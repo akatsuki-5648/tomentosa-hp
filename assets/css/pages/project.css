@@ -1,6 +1,5 @@
-/* project.css ── 植林プロジェクト固有（v2 の内容をそのまま・年表と地図） */
-.page-project .hero{min-height:92svh}
-.page-project .hero__stats{margin-top:2em}
-.page-project .tl .strip > .tile{flex-basis:min(78vw,380px)}
-.page-project .tl .strip > .tile--portrait{flex-basis:min(66vw,285px)}
-.page-project .leaflet-popup-content-wrapper{border-radius:8px;font-size:.9rem}
+/* project.css ── 植林プロジェクト固有。★本文は v2（souseikiri 移植の完成品）そのまま＝assets/souseikiri/style.css が描く。
+   ★ここは base.css からの【漏れ】を戻すだけ（base.css の .hero と名前が同じため）。★見た目は変えない */
+.page-project .souseikiri-embed .hero{padding:0;overflow:visible;isolation:auto}
+.page-project .souseikiri-embed .hero::after{content:none}
+.page-project .souseikiri-embed .leaflet-popup-content-wrapper{border-radius:8px}
