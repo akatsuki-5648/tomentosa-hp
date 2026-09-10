@@ -17,14 +17,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/base.css">
 
-<!-- ★生成：build.py  2026-09-10 19:38  ★本文は _src/pages/paulownia.html を直す（このファイルを直接編集しない） -->
+<!-- ★生成：build.py  2026-09-10 20:26  ★本文は _src/pages/paulownia.html を直す（このファイルを直接編集しない） -->
 </head>
 <body class="page-paulownia">
 <a class="sr-only" href="#main">本文へ</a>
 <div class="progress" aria-hidden="true"></div>
-<!-- ★ナビ＝08番のナビ8本。形＝番号付き上部バー（Unseen型）× 全画面メニュー（Scout型）× 項目に説明文（mount型）× ホバーで背景追従 -->
+<!-- ★ナビ＝08番のナビ8本【文言そのまま】（★上部バー・全画面メニュー・フッター・各ページの title/h1 を同じ文言に揃える＝Hikârư 2026-09-10 指摘）
+     形＝番号付き上部バー（Unseen型）× 全画面メニュー（Scout型）× 項目に説明文（mount型）× ホバーで背景追従
+     ★メニュー背景＝全画面（横長）なので【横長の写真だけ】を置く（縦長を全面に敷かない） -->
 <header class="nav" id="nav">
   <a class="nav__brand" href="index.html" aria-label="株式会社SANSEIパウロウニア・トメントサ トップ">
+    <!-- ★こころ：A10 ワードマーク（svg・横長・白抜き／深緑）。今は文字組みで代用 -->
     <span class="wm">SANSEI <em class="t-en">Paulownia Tomentosa</em><small>株式会社SANSEIパウロウニア・トメントサ</small></span>
   </a>
   <nav class="nav__list" aria-label="主ナビ">
@@ -32,8 +35,8 @@
     <a href="paulownia.html" data-slug="paulownia" data-n="02" aria-current="page">早生桐について</a>
     <a href="carbon-credit.html" data-slug="carbon-credit" data-n="03">カーボンクレジットの取組</a>
     <a href="project.html" data-slug="project" data-n="04">植林プロジェクト</a>
-    <a href="sustainability.html" data-slug="sustainability" data-n="05">サステナビリティ</a>
-    <a href="shop.html" data-slug="shop" data-n="06">購入</a>
+    <a href="sustainability.html" data-slug="sustainability" data-n="05">サステナビリティ（SDGs・ESG）</a>
+    <a href="shop.html" data-slug="shop" data-n="06">購入（EC）</a>
     <a href="news.html" data-slug="news" data-n="07">最新ニュース</a>
     <a href="contact.html" data-slug="contact" data-n="08">お問い合わせ</a>
   </nav>
@@ -42,23 +45,23 @@
 
 <div class="menu" id="menu" aria-hidden="true">
   <div class="menu__bg" aria-hidden="true">
-    <!-- ★こころ：A12 メニュー背景8枚（各項目の世界観）。今は植林地の実写を仮置き -->
-    <img data-bg="about" src="assets/img/hero.jpg" alt="">
-    <img data-bg="paulownia" src="assets/img/features-bg.jpg" alt="">
-    <img data-bg="carbon-credit" src="assets/img/tl/tl-0920-2.jpg" alt="">
-    <img data-bg="project" src="assets/img/project-mitsue.jpg" alt="">
-    <img data-bg="sustainability" src="assets/img/tl/tl-0921-3.jpg" alt="">
-    <img data-bg="shop" src="assets/img/tl/tl-0921-2.jpg" alt="">
-    <img data-bg="news" src="assets/img/timeline-current-1.jpg" alt="">
-    <img data-bg="contact" src="assets/img/contact-bg.jpg" alt="">
+    <!-- ★こころ：A12 メニュー背景8枚（横長 2400×1600・各項目の世界観）。今は伐採記録の横長7枚を意味で当て、1枚は重複 -->
+    <img data-bg="about" src="assets/img/tl/tl-0921-4.jpg" alt="">            <!-- 会社＝事業の土地（御杖村・尾根） -->
+    <img data-bg="paulownia" src="assets/img/tl/tl-0901-3.jpg" alt="">        <!-- 早生桐＝空と林冠（これから桐が入る斜面） -->
+    <img data-bg="carbon-credit" src="assets/img/tl/tl-0921-1.jpg" alt="">    <!-- クレジット＝俯瞰の面積 -->
+    <img data-bg="project" src="assets/img/project-ureshino.jpg" alt="">      <!-- プロジェクト＝植林地の全景 -->
+    <img data-bg="sustainability" src="assets/img/tl/tl-0921-2.jpg" alt="">   <!-- サステナ＝森と伐採地の境目 -->
+    <img data-bg="shop" src="assets/img/tl/tl-0921-5.jpg" alt="">             <!-- 購入＝（仮）作業道。★A09 が来たら差し替え -->
+    <img data-bg="news" src="assets/img/tl/tl-0921-3.jpg" alt="">             <!-- ニュース＝現場の人と重機 -->
+    <img data-bg="contact" src="assets/img/timeline-current-2.jpg" alt="">     <!-- 問合せ＝（重複：tl-0921-4 と同じ写真）★A12-08 待ち -->
   </div>
   <nav class="menu__list" aria-label="全画面メニュー">
     <a class="menu__item" href="about.html" data-bg="about"><span class="n">01</span><span class="ttl">会社概要</span><span class="desc">桐事業に特化する会社の姿勢と、会社情報</span></a>
     <a class="menu__item" href="paulownia.html" data-bg="paulownia"><span class="n">02</span><span class="ttl">早生桐について</span><span class="desc">樹種の特性・数字・よくある質問</span></a>
     <a class="menu__item" href="carbon-credit.html" data-bg="carbon-credit"><span class="n">03</span><span class="ttl">カーボンクレジットの取組</span><span class="desc">NCCCとの共同検討の位置づけ</span></a>
-    <a class="menu__item" href="project.html" data-bg="project"><span class="n">04</span><span class="ttl">植林プロジェクト</span><span class="desc">奈良県御杖村・三重県嬉野の2拠点</span></a>
-    <a class="menu__item" href="sustainability.html" data-bg="sustainability"><span class="n">05</span><span class="ttl">サステナビリティ</span><span class="desc">E・S・G と、情報開示の約束</span></a>
-    <a class="menu__item" href="shop.html" data-bg="shop"><span class="n">06</span><span class="ttl">購入</span><span class="desc">準備中。販売区分と開始のお知らせ</span></a>
+    <a class="menu__item" href="project.html" data-bg="project"><span class="n">04</span><span class="ttl">植林プロジェクト</span><span class="desc">奈良県御杖村・三重県嬉野の2拠点・歩み・地図</span></a>
+    <a class="menu__item" href="sustainability.html" data-bg="sustainability"><span class="n">05</span><span class="ttl">サステナビリティ（SDGs・ESG）</span><span class="desc">E・S・G と、情報開示の約束</span></a>
+    <a class="menu__item" href="shop.html" data-bg="shop"><span class="n">06</span><span class="ttl">購入（EC）</span><span class="desc">準備中。販売区分と開始のお知らせ</span></a>
     <a class="menu__item" href="news.html" data-bg="news"><span class="n">07</span><span class="ttl">最新ニュース</span><span class="desc">お知らせ・進捗・NCCC関連・メディア掲載</span></a>
     <a class="menu__item" href="contact.html" data-bg="contact"><span class="n">08</span><span class="ttl">お問い合わせ</span><span class="desc">1つの窓口から、内容に応じて担当へ</span></a>
   </nav>
@@ -70,27 +73,24 @@
 
 <div class="bar" aria-label="状態">
   <span><i class="dot"></i>NCCC 共同検討中 <span class="hide-sm">· 株式会社SANSEI 正会員（2026年9月現在）</span></span>
-  <span class="hide-sm">購入ページ 準備中</span>
+  <span class="hide-sm">購入（EC） 準備中</span>
   <a href="contact.html">お問い合わせ →</a>
 </div>
 <main id="main">
 
+<!-- ★この頁の骨組み：分割（左＝巨大1語＋h1／右＝縦枠に苗の実写）→ 注記 → 額縁の映像（WAM）→ 分割ステージ（左の文字が流れ、右の縦枠だけ入れ替わる）→ 数字 → 比較の棒 → 3本柱 → FAQ
+     ★トップ（全面ステージ）とは別の骨組み。★縦長の写真は全部【縦枠】に置いた（横倒し・全面敷きをしない） -->
 
-<section class="hero" aria-labelledby="h1">
-  <div class="hero__media" aria-hidden="true">
-    <!-- ★こころ：A04 桐の葉マクロ（若葉・逆光・2400×1600）。全面に敷く -->
-    <img src="assets/img/features-bg.jpg" alt="">
-    <canvas></canvas>
-  </div>
-  <div>
-    <p class="t-label hero__kicker">02 — Paulownia Tomentosa</p>
+<section class="split split--sticky" aria-labelledby="h1">
+  <div class="split__text">
+    <p class="t-label">02 — Paulownia Tomentosa</p>
+    <!-- ★こころ：A14 装飾文字「Tomentosa」（SVG・セリフ細字・若葉の差し色）。今は Cormorant の文字組みで代用 -->
     <p class="t-display hero__word" aria-hidden="true">Tomen<em>tosa</em></p>
-    <div class="hero__copy">
-      <h1 id="h1" class="t-h1">早生桐（パウロウニア・トメントサ）について</h1>
-      <p class="t-lead">成長の速さ、荒廃地・遊休地への適応性、メリクロン統一苗による均一性。一本の樹種が持つ可能性を、数字と注記をセットで示します。</p>
-    </div>
+    <h1 id="h1" class="t-h1">早生桐（パウロウニア・トメントサ）について</h1>
+    <p class="t-lead">成長の速さ、荒廃地・遊休地への適応性、メリクロン統一苗による均一性。一本の樹種が持つ可能性を、数字と注記をセットで示します。</p>
   </div>
-  <div class="hero__cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+  <!-- ★縦長＝早生桐の苗（ポット・実写）。この頁で唯一「桐そのもの」が写っている写真 -->
+  <figure class="split__media"><img src="assets/img/contact-bg.jpg" alt="早生桐（パウロウニア・トメントサ）の苗"><figcaption class="cap">早生桐の苗 · 実写</figcaption></figure>
 </section>
 
 <!-- ★NCCC§4 万能注記（全面カバー版・2026-08-05 制定）。★文面はそのまま。変えたのは「2026年9月現在」と href と色だけ。
@@ -114,28 +114,28 @@
 </div>
 
 
-<!-- 額縁の映像（WAM 型：全面ではなく余白を残す） -->
-<section class="section" aria-label="映像">
+<!-- 額縁の映像（Warren & Mahoney 型：全面ではなく余白を残す） -->
+<section class="section section--tight" aria-label="映像">
   <div class="frame reveal">
-    <!-- ★こころ：A13 桐の成長タイムラプス or 葉が風に揺れる映像（16:9・≤6MB）。今は地拵えの実写を仮置き -->
-    <video autoplay muted loop playsinline poster="assets/img/features-bg.jpg" preload="metadata"><source src="assets/video/jikoshira-1.mp4" type="video/mp4"></video>
-    <span class="frame__tag">植林地の記録 · 仮映像（差し替え予定）</span>
+    <!-- ★こころ：A13 桐の成長タイムラプス or 葉が風に揺れる映像（16:9・≤6MB）。今は地拵えの実写（横長の映像＝額縁の向きは合っている） -->
+    <video autoplay muted loop playsinline poster="assets/img/tl/tl-0921-2.jpg" preload="metadata"><source src="assets/video/jikoshira-1.mp4" type="video/mp4"></video>
+    <span class="frame__tag">御杖村 · 地拵えの記録（仮映像・差し替え予定）</span>
   </div>
 </section>
 
-<!-- 4つの特徴：ステージ（背景追従）で1つずつ -->
-<section class="stage" aria-labelledby="feat">
+<!-- 4つの特徴：分割ステージ（右の縦枠だけが入れ替わる） -->
+<section class="section stage stage--split" aria-labelledby="feat">
   <div class="stage__bg" aria-hidden="true">
-    <figure data-bg="f1"><img src="assets/img/tl/tl-0921-4.jpg" alt=""><figcaption>特徴 01 — 成長の速さ</figcaption></figure>
-    <figure data-bg="f2"><img src="assets/img/tl/tl-0920-3.jpg" alt=""><figcaption>特徴 02 — 荒廃地・遊休地への適応性</figcaption></figure>
-    <figure data-bg="f3"><img src="assets/img/hero.jpg" alt=""><figcaption>特徴 03 — メリクロン統一苗</figcaption></figure>
-    <figure data-bg="f4"><img src="assets/img/features-bg.jpg" alt=""><figcaption>特徴 04 — 品種登録の検討</figcaption></figure>
+    <figure data-bg="f1"><img src="assets/img/sk-hero.jpg" alt=""><figcaption>特徴 01 — 苗ハウスで伸びる早生桐（実写）</figcaption></figure>
+    <figure data-bg="f2"><img src="assets/img/tl/tl-0901-1.jpg" alt=""><figcaption>特徴 02 — 伐採後の斜面・御杖村（実写）</figcaption></figure>
+    <figure data-bg="f3"><img src="assets/img/sk-features-bg.jpg" alt=""><figcaption>特徴 03 — メリクロン苗の培養棚（実写）</figcaption></figure>
+    <figure data-bg="f4"><img src="assets/img/hero.jpg" alt=""><figcaption>特徴 04 — 均一に育つ苗（実写）</figcaption></figure>
   </div>
   <div class="stage__steps">
     <div class="stage__step" data-bg="f1"><div class="stage__card reveal"><p class="t-label">特徴 01</p><h2 id="feat" class="t-h2">成長の速さ</h2><p class="t-lead">5年程度で成木になる早さを持ち、スギ等の在来樹種と比べて短期間での収穫が見込めます。</p><p class="note-s4">※「5年程度」は算定条件下の計画値であり、個別条件により変動します。</p></div></div>
-    <div class="stage__step" data-bg="f2"><div class="stage__card stage__card--right reveal"><p class="t-label">特徴 02</p><h2 class="t-h2">荒廃地・遊休地への適応性</h2><p class="t-lead">これまで活用が難しかった荒廃地・遊休地でも植林が可能です。実際の植林可否は、土地ごとの調査が必要です。</p></div></div>
+    <div class="stage__step" data-bg="f2"><div class="stage__card reveal"><p class="t-label">特徴 02</p><h2 class="t-h2">荒廃地・遊休地への適応性</h2><p class="t-lead">これまで活用が難しかった荒廃地・遊休地でも植林が可能です。実際の植林可否は、土地ごとの調査が必要です。</p></div></div>
     <div class="stage__step" data-bg="f3"><div class="stage__card reveal"><p class="t-label">特徴 03</p><h2 class="t-h2">メリクロン統一苗による均一性</h2><p class="t-lead">組織培養技術による均一クローン苗を用いることで、品質のばらつきを抑えます。</p></div></div>
-    <div class="stage__step" data-bg="f4"><div class="stage__card stage__card--right reveal"><p class="t-label">特徴 04</p><h2 class="t-h2">品種登録の検討</h2><p class="t-lead">樹種特性の均一性を活かし、品種登録の可能性についても検討を進めています。</p><p class="note-s4">※申請・登録の状況は確認中です。確定次第、記載を改めます。</p></div></div>
+    <div class="stage__step" data-bg="f4"><div class="stage__card reveal"><p class="t-label">特徴 04</p><h2 class="t-h2">品種登録の検討</h2><p class="t-lead">樹種特性の均一性を活かし、品種登録の可能性についても検討を進めています。</p><p class="note-s4">※申請・登録の状況は確認中です。確定次第、記載を改めます。</p></div></div>
   </div>
 </section>
 
@@ -150,35 +150,38 @@
   <div class="wrap" style="margin-top:2em"><p class="note-s4">※本数値は算定条件下の理論値・計画値であり、NCCCによる認証値ではありません。今後、共同検討の中で実測・検証を進めてまいります。</p></div>
 </section>
 
-<!-- 成長比較 -->
+<!-- 成木サイクルの比較：数字を並べるのではなく【長さ】で見せる（棒） -->
 <section class="section section--bg" aria-labelledby="cmp">
-  <div class="bgfill" aria-hidden="true"><img src="assets/img/tl/tl-0901-2.jpg" alt="" loading="lazy"></div>
-  <div class="head"><p class="t-label">Comparison</p><h2 id="cmp" class="t-h2">成木サイクルの比較</h2></div>
-  <div class="figures">
-    <div class="figure reveal"><p class="t-num">5<sup>年</sup></p><p class="figure__what">早生桐（目安）</p><p class="figure__src">Sources: 当社計画値</p></div>
-    <div class="figure reveal" data-delay="1"><p class="t-num">約50<sup>年</sup></p><p class="figure__what">スギ（一般的な指標）</p><p class="figure__src">Sources: 一般に紹介される指標</p></div>
+  <div class="bgfill" aria-hidden="true"><img src="assets/img/tl/tl-0921-4.jpg" alt="" loading="lazy"></div>
+  <div class="head head--split">
+    <div><p class="t-label">Comparison</p><h2 id="cmp" class="t-h2">成木サイクルの比較</h2></div>
+    <p class="muted">早生桐は在来樹種と比較して大幅に短い成木サイクルを持つ樹種です。</p>
   </div>
-  <div class="wrap" style="margin-top:2em;display:grid;gap:1em;max-width:calc(var(--measure) + 2 * var(--gutter))">
-    <p class="reveal">早生桐は在来樹種と比較して大幅に短い成木サイクルを持つ樹種です。</p>
+  <div class="bars">
+    <div class="bars__row"><span class="t-label t-label--cream">早生桐（目安）</span><span class="bars__bar"><i style="--w:10%"></i></span><span class="bars__val">5年</span></div>
+    <div class="bars__row"><span class="t-label t-label--cream">スギ（一般的な指標）</span><span class="bars__bar"><i style="--w:100%"></i></span><span class="bars__val">約50年</span></div>
+  </div>
+  <div class="wrap" style="margin-top:2em;max-width:calc(var(--measure) + 2 * var(--gutter))">
     <p class="note-s4 reveal">※比較数値は一般的に紹介される指標であり、個別条件により変動します。当サイトには異なる算定条件に基づく複数の数値が併記されている場合があります。</p>
   </div>
 </section>
 
-<!-- なぜ早生桐なのか -->
+<!-- なぜ早生桐なのか：3本柱（カードにしない・色面の上の3段） -->
 <section class="section section--cream" aria-labelledby="why">
   <div class="head head--split">
     <div><p class="t-label">Why</p><h2 id="why" class="t-h2">なぜ早生桐なのか</h2></div>
     <p class="muted">桐事業専業である理由の、技術的な裏付け。</p>
   </div>
-  <div class="grid grid--3">
-    <div class="tile-bg reveal"><img src="assets/img/tl/tl-0921-5.jpg" alt="" loading="lazy"><span class="n">01</span><h3 class="t-h3">短いサイクルで結果を見られる</h3><p>5年程度の成木サイクルは、植林の結果を事業の時間軸で検証できるということです。</p></div>
-    <div class="tile-bg reveal" data-delay="1"><img src="assets/img/tl/tl-0901-3.jpg" alt="" loading="lazy"><span class="n">02</span><h3 class="t-h3">使われていない土地に向く</h3><p>荒廃地・遊休地という社会的な課題と、樹種の適応性が重なります。</p></div>
-    <div class="tile-bg reveal" data-delay="2"><img src="assets/img/hero.jpg" alt="" loading="lazy"><span class="n">03</span><h3 class="t-h3">均一な苗で、検証できる</h3><p>メリクロン統一苗は品質のばらつきを抑え、算定・実測の前提条件を揃えます。</p></div>
+  <div class="cols">
+    <div class="reveal"><span class="n">01</span><h3 class="t-h3">短いサイクルで結果を見られる</h3><p class="muted">5年程度の成木サイクルは、植林の結果を事業の時間軸で検証できるということです。</p></div>
+    <div class="reveal" data-delay="1"><span class="n">02</span><h3 class="t-h3">使われていない土地に向く</h3><p class="muted">荒廃地・遊休地という社会的な課題と、樹種の適応性が重なります。</p></div>
+    <div class="reveal" data-delay="2"><span class="n">03</span><h3 class="t-h3">均一な苗で、検証できる</h3><p class="muted">メリクロン統一苗は品質のばらつきを抑え、算定・実測の前提条件を揃えます。</p></div>
   </div>
 </section>
 
-<!-- FAQ（Finite 型） -->
-<section class="section" aria-labelledby="faq">
+<!-- FAQ（Finite 型・開閉「+」） -->
+<section class="section section--bg" aria-labelledby="faq">
+  <div class="field" aria-hidden="true"><canvas data-particles></canvas><span class="glyph">?</span></div>
   <div class="head"><p class="t-label">FAQ</p><h2 id="faq" class="t-h2">よくある質問</h2></div>
   <div class="faq">
     <details class="reveal"><summary>早生桐はどんな土地でも植林できますか？</summary><p class="a">荒廃地・遊休地への適応性を持つ樹種ですが、実際の植林可否は土地ごとの調査が必要です。</p></details>
@@ -188,9 +191,9 @@
 </section>
 
 </main>
-<!-- ★フッター：07番の4カラム＋グラデ線＋状態バッジ。背景にも写真（裸の文字を作らない） -->
+<!-- ★フッター：07番の4カラム＋状態バッジ。★上の線は引かない＝背景の写真（横長・植林地の俯瞰）の面で受ける。★リンク文言は08番のナビ8本と同じ -->
 <footer class="footer">
-  <div class="footer__bg" aria-hidden="true"><img src="assets/img/tl/tl-0920-1.jpg" alt="" loading="lazy"><!-- ★こころ：A07 フッター背景（夕方の植林地・低彩度） --></div>
+  <div class="footer__bg" aria-hidden="true"><img src="assets/img/tl/tl-0921-5.jpg" alt="" loading="lazy"><!-- ★こころ：A07 フッター背景（夕方の植林地・横長・低彩度）。今は作業道の俯瞰 --></div>
   <div class="footer__grid">
     <div>
       <p class="wm">SANSEI <em class="t-en">Paulownia Tomentosa</em><small>株式会社SANSEIパウロウニア・トメントサ</small></p>
@@ -203,8 +206,8 @@
         <li><a href="paulownia.html">早生桐について</a></li>
         <li><a href="carbon-credit.html">カーボンクレジットの取組</a></li>
         <li><a href="project.html">植林プロジェクト</a></li>
-        <li><a href="sustainability.html">サステナビリティ</a></li>
-        <li><a href="shop.html">購入（準備中）</a></li>
+        <li><a href="sustainability.html">サステナビリティ（SDGs・ESG）</a></li>
+        <li><a href="shop.html">購入（EC）<span class="small muted">・準備中</span></a></li>
       </ul>
     </div>
     <div>
@@ -225,7 +228,7 @@
   </div>
   <div class="footer__copy">
     <span>© 2026 株式会社SANSEIパウロウニア・トメントサ</span>
-    <span>仮公開版（2026-09-10 19:38）· 映像・画像は差し替え予定</span>
+    <span>仮公開版（2026-09-10 20:26）· 映像・画像・装飾文字は差し替え予定</span>
   </div>
 </footer>
 <script src="assets/js/site.js" defer></script>

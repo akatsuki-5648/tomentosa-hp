@@ -1,4 +1,6 @@
-/* project.css ── 植林プロジェクト固有 */
-.page-project .hero__word{font-size:clamp(3rem,9.5vw,9rem)}
-.page-project .strip > *{flex-basis:min(82vw,460px)}
-.page-project .offset .card .t-h2{font-size:clamp(1.5rem,2.6vw,2.4rem)}
+/* project.css ── 植林プロジェクト固有（v2 の内容をそのまま・年表と地図） */
+.page-project .hero{min-height:92svh}
+.page-project .hero__stats{margin-top:2em}
+.page-project .tl .strip > .tile{flex-basis:min(78vw,380px)}
+.page-project .tl .strip > .tile--portrait{flex-basis:min(66vw,285px)}
+.page-project .leaflet-popup-content-wrapper{border-radius:8px;font-size:.9rem}

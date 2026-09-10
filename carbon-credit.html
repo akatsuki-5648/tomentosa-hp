@@ -17,14 +17,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/base.css">
 
-<!-- ★生成：build.py  2026-09-10 19:38  ★本文は _src/pages/carbon-credit.html を直す（このファイルを直接編集しない） -->
+<!-- ★生成：build.py  2026-09-10 20:26  ★本文は _src/pages/carbon-credit.html を直す（このファイルを直接編集しない） -->
 </head>
 <body class="page-carbon-credit">
 <a class="sr-only" href="#main">本文へ</a>
 <div class="progress" aria-hidden="true"></div>
-<!-- ★ナビ＝08番のナビ8本。形＝番号付き上部バー（Unseen型）× 全画面メニュー（Scout型）× 項目に説明文（mount型）× ホバーで背景追従 -->
+<!-- ★ナビ＝08番のナビ8本【文言そのまま】（★上部バー・全画面メニュー・フッター・各ページの title/h1 を同じ文言に揃える＝Hikârư 2026-09-10 指摘）
+     形＝番号付き上部バー（Unseen型）× 全画面メニュー（Scout型）× 項目に説明文（mount型）× ホバーで背景追従
+     ★メニュー背景＝全画面（横長）なので【横長の写真だけ】を置く（縦長を全面に敷かない） -->
 <header class="nav" id="nav">
   <a class="nav__brand" href="index.html" aria-label="株式会社SANSEIパウロウニア・トメントサ トップ">
+    <!-- ★こころ：A10 ワードマーク（svg・横長・白抜き／深緑）。今は文字組みで代用 -->
     <span class="wm">SANSEI <em class="t-en">Paulownia Tomentosa</em><small>株式会社SANSEIパウロウニア・トメントサ</small></span>
   </a>
   <nav class="nav__list" aria-label="主ナビ">
@@ -32,8 +35,8 @@
     <a href="paulownia.html" data-slug="paulownia" data-n="02">早生桐について</a>
     <a href="carbon-credit.html" data-slug="carbon-credit" data-n="03" aria-current="page">カーボンクレジットの取組</a>
     <a href="project.html" data-slug="project" data-n="04">植林プロジェクト</a>
-    <a href="sustainability.html" data-slug="sustainability" data-n="05">サステナビリティ</a>
-    <a href="shop.html" data-slug="shop" data-n="06">購入</a>
+    <a href="sustainability.html" data-slug="sustainability" data-n="05">サステナビリティ（SDGs・ESG）</a>
+    <a href="shop.html" data-slug="shop" data-n="06">購入（EC）</a>
     <a href="news.html" data-slug="news" data-n="07">最新ニュース</a>
     <a href="contact.html" data-slug="contact" data-n="08">お問い合わせ</a>
   </nav>
@@ -42,23 +45,23 @@
 
 <div class="menu" id="menu" aria-hidden="true">
   <div class="menu__bg" aria-hidden="true">
-    <!-- ★こころ：A12 メニュー背景8枚（各項目の世界観）。今は植林地の実写を仮置き -->
-    <img data-bg="about" src="assets/img/hero.jpg" alt="">
-    <img data-bg="paulownia" src="assets/img/features-bg.jpg" alt="">
-    <img data-bg="carbon-credit" src="assets/img/tl/tl-0920-2.jpg" alt="">
-    <img data-bg="project" src="assets/img/project-mitsue.jpg" alt="">
-    <img data-bg="sustainability" src="assets/img/tl/tl-0921-3.jpg" alt="">
-    <img data-bg="shop" src="assets/img/tl/tl-0921-2.jpg" alt="">
-    <img data-bg="news" src="assets/img/timeline-current-1.jpg" alt="">
-    <img data-bg="contact" src="assets/img/contact-bg.jpg" alt="">
+    <!-- ★こころ：A12 メニュー背景8枚（横長 2400×1600・各項目の世界観）。今は伐採記録の横長7枚を意味で当て、1枚は重複 -->
+    <img data-bg="about" src="assets/img/tl/tl-0921-4.jpg" alt="">            <!-- 会社＝事業の土地（御杖村・尾根） -->
+    <img data-bg="paulownia" src="assets/img/tl/tl-0901-3.jpg" alt="">        <!-- 早生桐＝空と林冠（これから桐が入る斜面） -->
+    <img data-bg="carbon-credit" src="assets/img/tl/tl-0921-1.jpg" alt="">    <!-- クレジット＝俯瞰の面積 -->
+    <img data-bg="project" src="assets/img/project-ureshino.jpg" alt="">      <!-- プロジェクト＝植林地の全景 -->
+    <img data-bg="sustainability" src="assets/img/tl/tl-0921-2.jpg" alt="">   <!-- サステナ＝森と伐採地の境目 -->
+    <img data-bg="shop" src="assets/img/tl/tl-0921-5.jpg" alt="">             <!-- 購入＝（仮）作業道。★A09 が来たら差し替え -->
+    <img data-bg="news" src="assets/img/tl/tl-0921-3.jpg" alt="">             <!-- ニュース＝現場の人と重機 -->
+    <img data-bg="contact" src="assets/img/timeline-current-2.jpg" alt="">     <!-- 問合せ＝（重複：tl-0921-4 と同じ写真）★A12-08 待ち -->
   </div>
   <nav class="menu__list" aria-label="全画面メニュー">
     <a class="menu__item" href="about.html" data-bg="about"><span class="n">01</span><span class="ttl">会社概要</span><span class="desc">桐事業に特化する会社の姿勢と、会社情報</span></a>
     <a class="menu__item" href="paulownia.html" data-bg="paulownia"><span class="n">02</span><span class="ttl">早生桐について</span><span class="desc">樹種の特性・数字・よくある質問</span></a>
     <a class="menu__item" href="carbon-credit.html" data-bg="carbon-credit"><span class="n">03</span><span class="ttl">カーボンクレジットの取組</span><span class="desc">NCCCとの共同検討の位置づけ</span></a>
-    <a class="menu__item" href="project.html" data-bg="project"><span class="n">04</span><span class="ttl">植林プロジェクト</span><span class="desc">奈良県御杖村・三重県嬉野の2拠点</span></a>
-    <a class="menu__item" href="sustainability.html" data-bg="sustainability"><span class="n">05</span><span class="ttl">サステナビリティ</span><span class="desc">E・S・G と、情報開示の約束</span></a>
-    <a class="menu__item" href="shop.html" data-bg="shop"><span class="n">06</span><span class="ttl">購入</span><span class="desc">準備中。販売区分と開始のお知らせ</span></a>
+    <a class="menu__item" href="project.html" data-bg="project"><span class="n">04</span><span class="ttl">植林プロジェクト</span><span class="desc">奈良県御杖村・三重県嬉野の2拠点・歩み・地図</span></a>
+    <a class="menu__item" href="sustainability.html" data-bg="sustainability"><span class="n">05</span><span class="ttl">サステナビリティ（SDGs・ESG）</span><span class="desc">E・S・G と、情報開示の約束</span></a>
+    <a class="menu__item" href="shop.html" data-bg="shop"><span class="n">06</span><span class="ttl">購入（EC）</span><span class="desc">準備中。販売区分と開始のお知らせ</span></a>
     <a class="menu__item" href="news.html" data-bg="news"><span class="n">07</span><span class="ttl">最新ニュース</span><span class="desc">お知らせ・進捗・NCCC関連・メディア掲載</span></a>
     <a class="menu__item" href="contact.html" data-bg="contact"><span class="n">08</span><span class="ttl">お問い合わせ</span><span class="desc">1つの窓口から、内容に応じて担当へ</span></a>
   </nav>
@@ -70,16 +73,21 @@
 
 <div class="bar" aria-label="状態">
   <span><i class="dot"></i>NCCC 共同検討中 <span class="hide-sm">· 株式会社SANSEI 正会員（2026年9月現在）</span></span>
-  <span class="hide-sm">購入ページ 準備中</span>
+  <span class="hide-sm">購入（EC） 準備中</span>
   <a href="contact.html">お問い合わせ →</a>
 </div>
 <main id="main">
 
+<!-- ★この頁の骨組み：短いヒーロー（空と林冠）→ 注記 → 引用の段（認められた言葉を大きく）→ 90t を画面いっぱいの数字に（直下に注記）→ 横並びの4段 → FAQ 7 → 横一列の3枚
+     ★文書の頁。写真は「空」と「面積」だけ。それ以外は色面と描画の面 -->
 
 <section class="hero hero--page" aria-labelledby="h1">
   <div class="hero__media" aria-hidden="true">
-    <!-- ★こころ：A08 空と林冠（見上げ・光芒・2400×1600） -->
-    <img src="assets/img/tl/tl-0920-2.jpg" alt="">
+    <!-- ★横長＝空と林冠（伐採後の斜面から見上げる杉と青空・実写）。縦画面では縦長（同じ斜面）へ。★こころ：A08 空と林冠（横 2400×1600 ＋ 縦） -->
+    <picture>
+      <source media="(orientation:portrait)" srcset="assets/img/tl/tl-0901-2.jpg">
+      <img src="assets/img/tl/tl-0901-3.jpg" alt="">
+    </picture>
   </div>
   <div>
     <p class="t-label hero__kicker">03 — Carbon Credit</p>
@@ -109,47 +117,49 @@
 </div>
 
 
-<!-- NCCCとの共同検討（§4 使用可能表現） -->
-<section class="section section--bg" aria-labelledby="nccc">
-  <div class="bgfill" aria-hidden="true"><img src="assets/img/features-bg.jpg" alt="" loading="lazy"></div>
+<!-- 引用の段（§4 使用可能表現を、そのまま大きく） -->
+<section class="section section--cream" aria-labelledby="nccc">
   <div class="head"><p class="t-label">NCCC</p><h2 id="nccc" class="t-h2">NCCCとの共同検討</h2></div>
-  <div class="wrap" style="display:grid;gap:1.2em;max-width:calc(var(--measure) + 2 * var(--gutter))">
-    <p class="t-lead reveal">株式会社SANSEIはNCCC（一社ナチュラルキャピタルクレジットコンソーシアム）に加盟し、早生桐に関するCO₂吸収量の算定方法、方法論及び制度適合性について共同で検討を進めています。</p>
+  <div class="wrap" style="display:grid;gap:1.6em;max-width:calc(70ch + 2 * var(--gutter))">
+    <p class="t-quote reveal">株式会社SANSEIはNCCC（一社ナチュラルキャピタルクレジットコンソーシアム）に加盟し、早生桐に関するCO₂吸収量の算定方法、方法論及び制度適合性について共同で検討を進めています。</p>
     <p class="reveal" data-delay="1">株式会社SANSEIパウロウニア・トメントサは、この共同検討に関わる桐事業を専業で担う会社です。現時点でNCCCによる正式な認定・認証は行われておらず、クレジット化が確定・保証されたものではありません。</p>
   </div>
 </section>
 
-<!-- 算定の考え方：90t の直下に注記（World Tree 型の位置） -->
-<section class="section section--cream" aria-labelledby="calc">
-  <div class="head head--split">
-    <div><p class="t-label">Method</p><h2 id="calc" class="t-h2">算定の考え方</h2></div>
-    <p class="muted">数字の直下に、必ず注記を置きます。</p>
-  </div>
-  <div class="figures">
-    <div class="figure reveal"><p class="t-num">90<sup>t-CO₂/ha・年</sup></p><p class="figure__what">CO₂吸収量（理論値）</p><p class="figure__src">Sources: 樹種の光合成速度・植栽密度等の条件に基づく理論上の算定値</p></div>
-  </div>
-  <div class="wrap" style="margin-top:1.4em;display:grid;gap:1.2em;max-width:calc(var(--measure) + 2 * var(--gutter))">
-    <p class="note-s4 reveal">※本数値は算定条件下の理論値であり、NCCCによる認証値ではありません。今後、共同検討の中で実測・検証を進めてまいります。</p>
-    <p class="reveal" data-delay="1">CO₂吸収量の算定は、樹種の光合成速度・植栽密度等の条件に基づく理論値です。実測・検証はNCCCとの共同検討の中で今後進めてまいります。</p>
-    <p class="reveal" data-delay="2">算定にあたっては、成長速度・植栽本数・拠点面積等、複数の条件を踏まえた検討が必要であり、現時点の数値はあくまで理論上の目安として扱っています。</p>
+<!-- 算定の考え方：90t を画面いっぱいに。★注記は数字の直下（World Tree「Sources:」の位置） -->
+<section class="section section--bg" aria-labelledby="calc" style="padding:0">
+  <div class="bgfill" aria-hidden="true"><img src="assets/img/tl/tl-0921-1.jpg" alt="" loading="lazy"></div>
+  <div class="figure-hero">
+    <p class="t-label">Method — CO₂吸収量（理論値）</p>
+    <p class="t-num reveal">90<sup>t-CO₂ / ha · 年</sup></p>
+    <p class="figure__src">Sources: 樹種の光合成速度・植栽密度等の条件に基づく理論上の算定値</p>
+    <p class="note-s4 reveal" style="max-width:62ch">※本数値は算定条件下の理論値であり、NCCCによる認証値ではありません。今後、共同検討の中で実測・検証を進めてまいります。</p>
+    <div style="display:grid;gap:1.2em;max-width:var(--measure);margin-top:1em">
+      <h2 id="calc" class="t-h3">算定の考え方</h2>
+      <p class="reveal" data-delay="1">CO₂吸収量の算定は、樹種の光合成速度・植栽密度等の条件に基づく理論値です。実測・検証はNCCCとの共同検討の中で今後進めてまいります。</p>
+      <p class="reveal" data-delay="2">算定にあたっては、成長速度・植栽本数・拠点面積等、複数の条件を踏まえた検討が必要であり、現時点の数値はあくまで理論上の目安として扱っています。</p>
+    </div>
   </div>
 </section>
 
-<!-- 今後の検討プロセス（Finite 型の段階） -->
-<section class="section section--bg" aria-labelledby="proc">
-  <div class="bgfill" aria-hidden="true"><img src="assets/img/tl/tl-0901-1.jpg" alt="" loading="lazy"></div>
-  <div class="head"><p class="t-label">Process</p><h2 id="proc" class="t-h2">今後の検討プロセス</h2></div>
-  <div class="steps">
+<!-- 今後の検討プロセス（横並びの4段・線なし） -->
+<section class="section section--cream" aria-labelledby="proc">
+  <div class="head head--split">
+    <div><p class="t-label">Process</p><h2 id="proc" class="t-h2">今後の検討プロセス</h2></div>
+    <p class="muted">順番は現時点の想定です。</p>
+  </div>
+  <div class="steps steps--row">
     <div class="step reveal"><div><h3 class="t-h3">算定方法の検討</h3><p>早生桐のCO₂吸収量算定に用いる方法論をNCCCと共同で検討します。</p></div></div>
     <div class="step reveal" data-delay="1"><div><h3 class="t-h3">制度適合性の確認</h3><p>国内外の制度・基準との適合性について確認を進めます。</p></div></div>
     <div class="step reveal" data-delay="2"><div><h3 class="t-h3">実測・検証</h3><p>理論値と実測値のすり合わせを行います。</p></div></div>
     <div class="step reveal" data-delay="3"><div><h3 class="t-h3">共同検討の結果公表</h3><p>検討状況について、進捗に応じて本サイトでお知らせします。</p></div></div>
   </div>
-  <div class="wrap" style="margin-top:1.6em"><p class="note-s4">※上記は現時点の想定プロセスであり、進行状況により変更される可能性があります。</p></div>
+  <div class="wrap" style="margin-top:2em"><p class="note-s4">※上記は現時点の想定プロセスであり、進行状況により変更される可能性があります。</p></div>
 </section>
 
-<!-- FAQ 7 -->
-<section class="section section--cream" aria-labelledby="faq">
+<!-- FAQ 7（「いいえ」で答える） -->
+<section class="section section--bg" aria-labelledby="faq">
+  <div class="field" aria-hidden="true"><canvas data-particles></canvas><span class="glyph">Q</span></div>
   <div class="head head--split">
     <div><p class="t-label">FAQ</p><h2 id="faq" class="t-h2">よくある質問</h2></div>
     <p class="muted">「いいえ」と答えるべきことは、「いいえ」と答えます。</p>
@@ -165,21 +175,21 @@
   </div>
 </section>
 
-<!-- ロードマップ：横一列（Rive 型）3枚 -->
-<section class="section" aria-labelledby="road">
+<!-- 今後の展開：横一列（Rive 型）3枚・横長の写真だけ -->
+<section class="section section--tight section--cream" aria-labelledby="road">
   <div class="head"><p class="t-label">Roadmap</p><h2 id="road" class="t-h2">今後の展開</h2></div>
   <div class="strip">
-    <div class="tile reveal"><img src="assets/img/tl/tl-0921-1.jpg" alt="" loading="lazy"><div class="tile__txt"><span class="tile__year">現在</span><p>NCCCとの共同検討段階</p></div></div>
-    <div class="tile reveal" data-delay="1"><img src="assets/img/tl/tl-0920-3.jpg" alt="" loading="lazy"><div class="tile__txt"><span class="tile__year">今後</span><p>算定方法・制度適合性の検討、実測・検証</p></div></div>
-    <div class="tile reveal" data-delay="2"><img src="assets/img/timeline-current-2.jpg" alt="" loading="lazy"><div class="tile__txt"><span class="tile__year">公表</span><p>検討結果は最新ニュースページで随時お知らせします</p></div></div>
+    <div class="tile reveal"><img src="assets/img/tl/tl-0921-2.jpg" alt="" loading="lazy"><div class="tile__txt"><span class="tile__year">現在</span><p>NCCCとの共同検討段階</p></div></div>
+    <div class="tile reveal" data-delay="1"><img src="assets/img/tl/tl-0921-3.jpg" alt="" loading="lazy"><div class="tile__txt"><span class="tile__year">今後</span><p>算定方法・制度適合性の検討、実測・検証</p></div></div>
+    <div class="tile reveal" data-delay="2"><img src="assets/img/project-ureshino.jpg" alt="" loading="lazy"><div class="tile__txt"><span class="tile__year">公表</span><p>検討結果は最新ニュースページで随時お知らせします</p></div></div>
   </div>
   <div class="wrap"><p><a class="btn" href="news.html">最新ニュースを見る</a></p></div>
 </section>
 
 </main>
-<!-- ★フッター：07番の4カラム＋グラデ線＋状態バッジ。背景にも写真（裸の文字を作らない） -->
+<!-- ★フッター：07番の4カラム＋状態バッジ。★上の線は引かない＝背景の写真（横長・植林地の俯瞰）の面で受ける。★リンク文言は08番のナビ8本と同じ -->
 <footer class="footer">
-  <div class="footer__bg" aria-hidden="true"><img src="assets/img/tl/tl-0920-1.jpg" alt="" loading="lazy"><!-- ★こころ：A07 フッター背景（夕方の植林地・低彩度） --></div>
+  <div class="footer__bg" aria-hidden="true"><img src="assets/img/tl/tl-0921-5.jpg" alt="" loading="lazy"><!-- ★こころ：A07 フッター背景（夕方の植林地・横長・低彩度）。今は作業道の俯瞰 --></div>
   <div class="footer__grid">
     <div>
       <p class="wm">SANSEI <em class="t-en">Paulownia Tomentosa</em><small>株式会社SANSEIパウロウニア・トメントサ</small></p>
@@ -192,8 +202,8 @@
         <li><a href="paulownia.html">早生桐について</a></li>
         <li><a href="carbon-credit.html">カーボンクレジットの取組</a></li>
         <li><a href="project.html">植林プロジェクト</a></li>
-        <li><a href="sustainability.html">サステナビリティ</a></li>
-        <li><a href="shop.html">購入（準備中）</a></li>
+        <li><a href="sustainability.html">サステナビリティ（SDGs・ESG）</a></li>
+        <li><a href="shop.html">購入（EC）<span class="small muted">・準備中</span></a></li>
       </ul>
     </div>
     <div>
@@ -214,7 +224,7 @@
   </div>
   <div class="footer__copy">
     <span>© 2026 株式会社SANSEIパウロウニア・トメントサ</span>
-    <span>仮公開版（2026-09-10 19:38）· 映像・画像は差し替え予定</span>
+    <span>仮公開版（2026-09-10 20:26）· 映像・画像・装飾文字は差し替え予定</span>
   </div>
 </footer>
 <script src="assets/js/site.js" defer></script>

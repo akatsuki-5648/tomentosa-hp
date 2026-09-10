@@ -17,14 +17,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/base.css">
 
-<!-- ★生成：build.py  2026-09-10 19:38  ★本文は _src/pages/about.html を直す（このファイルを直接編集しない） -->
+<!-- ★生成：build.py  2026-09-10 20:26  ★本文は _src/pages/about.html を直す（このファイルを直接編集しない） -->
 </head>
 <body class="page-about">
 <a class="sr-only" href="#main">本文へ</a>
 <div class="progress" aria-hidden="true"></div>
-<!-- ★ナビ＝08番のナビ8本。形＝番号付き上部バー（Unseen型）× 全画面メニュー（Scout型）× 項目に説明文（mount型）× ホバーで背景追従 -->
+<!-- ★ナビ＝08番のナビ8本【文言そのまま】（★上部バー・全画面メニュー・フッター・各ページの title/h1 を同じ文言に揃える＝Hikârư 2026-09-10 指摘）
+     形＝番号付き上部バー（Unseen型）× 全画面メニュー（Scout型）× 項目に説明文（mount型）× ホバーで背景追従
+     ★メニュー背景＝全画面（横長）なので【横長の写真だけ】を置く（縦長を全面に敷かない） -->
 <header class="nav" id="nav">
   <a class="nav__brand" href="index.html" aria-label="株式会社SANSEIパウロウニア・トメントサ トップ">
+    <!-- ★こころ：A10 ワードマーク（svg・横長・白抜き／深緑）。今は文字組みで代用 -->
     <span class="wm">SANSEI <em class="t-en">Paulownia Tomentosa</em><small>株式会社SANSEIパウロウニア・トメントサ</small></span>
   </a>
   <nav class="nav__list" aria-label="主ナビ">
@@ -32,8 +35,8 @@
     <a href="paulownia.html" data-slug="paulownia" data-n="02">早生桐について</a>
     <a href="carbon-credit.html" data-slug="carbon-credit" data-n="03">カーボンクレジットの取組</a>
     <a href="project.html" data-slug="project" data-n="04">植林プロジェクト</a>
-    <a href="sustainability.html" data-slug="sustainability" data-n="05">サステナビリティ</a>
-    <a href="shop.html" data-slug="shop" data-n="06">購入</a>
+    <a href="sustainability.html" data-slug="sustainability" data-n="05">サステナビリティ（SDGs・ESG）</a>
+    <a href="shop.html" data-slug="shop" data-n="06">購入（EC）</a>
     <a href="news.html" data-slug="news" data-n="07">最新ニュース</a>
     <a href="contact.html" data-slug="contact" data-n="08">お問い合わせ</a>
   </nav>
@@ -42,23 +45,23 @@
 
 <div class="menu" id="menu" aria-hidden="true">
   <div class="menu__bg" aria-hidden="true">
-    <!-- ★こころ：A12 メニュー背景8枚（各項目の世界観）。今は植林地の実写を仮置き -->
-    <img data-bg="about" src="assets/img/hero.jpg" alt="">
-    <img data-bg="paulownia" src="assets/img/features-bg.jpg" alt="">
-    <img data-bg="carbon-credit" src="assets/img/tl/tl-0920-2.jpg" alt="">
-    <img data-bg="project" src="assets/img/project-mitsue.jpg" alt="">
-    <img data-bg="sustainability" src="assets/img/tl/tl-0921-3.jpg" alt="">
-    <img data-bg="shop" src="assets/img/tl/tl-0921-2.jpg" alt="">
-    <img data-bg="news" src="assets/img/timeline-current-1.jpg" alt="">
-    <img data-bg="contact" src="assets/img/contact-bg.jpg" alt="">
+    <!-- ★こころ：A12 メニュー背景8枚（横長 2400×1600・各項目の世界観）。今は伐採記録の横長7枚を意味で当て、1枚は重複 -->
+    <img data-bg="about" src="assets/img/tl/tl-0921-4.jpg" alt="">            <!-- 会社＝事業の土地（御杖村・尾根） -->
+    <img data-bg="paulownia" src="assets/img/tl/tl-0901-3.jpg" alt="">        <!-- 早生桐＝空と林冠（これから桐が入る斜面） -->
+    <img data-bg="carbon-credit" src="assets/img/tl/tl-0921-1.jpg" alt="">    <!-- クレジット＝俯瞰の面積 -->
+    <img data-bg="project" src="assets/img/project-ureshino.jpg" alt="">      <!-- プロジェクト＝植林地の全景 -->
+    <img data-bg="sustainability" src="assets/img/tl/tl-0921-2.jpg" alt="">   <!-- サステナ＝森と伐採地の境目 -->
+    <img data-bg="shop" src="assets/img/tl/tl-0921-5.jpg" alt="">             <!-- 購入＝（仮）作業道。★A09 が来たら差し替え -->
+    <img data-bg="news" src="assets/img/tl/tl-0921-3.jpg" alt="">             <!-- ニュース＝現場の人と重機 -->
+    <img data-bg="contact" src="assets/img/timeline-current-2.jpg" alt="">     <!-- 問合せ＝（重複：tl-0921-4 と同じ写真）★A12-08 待ち -->
   </div>
   <nav class="menu__list" aria-label="全画面メニュー">
     <a class="menu__item" href="about.html" data-bg="about"><span class="n">01</span><span class="ttl">会社概要</span><span class="desc">桐事業に特化する会社の姿勢と、会社情報</span></a>
     <a class="menu__item" href="paulownia.html" data-bg="paulownia"><span class="n">02</span><span class="ttl">早生桐について</span><span class="desc">樹種の特性・数字・よくある質問</span></a>
     <a class="menu__item" href="carbon-credit.html" data-bg="carbon-credit"><span class="n">03</span><span class="ttl">カーボンクレジットの取組</span><span class="desc">NCCCとの共同検討の位置づけ</span></a>
-    <a class="menu__item" href="project.html" data-bg="project"><span class="n">04</span><span class="ttl">植林プロジェクト</span><span class="desc">奈良県御杖村・三重県嬉野の2拠点</span></a>
-    <a class="menu__item" href="sustainability.html" data-bg="sustainability"><span class="n">05</span><span class="ttl">サステナビリティ</span><span class="desc">E・S・G と、情報開示の約束</span></a>
-    <a class="menu__item" href="shop.html" data-bg="shop"><span class="n">06</span><span class="ttl">購入</span><span class="desc">準備中。販売区分と開始のお知らせ</span></a>
+    <a class="menu__item" href="project.html" data-bg="project"><span class="n">04</span><span class="ttl">植林プロジェクト</span><span class="desc">奈良県御杖村・三重県嬉野の2拠点・歩み・地図</span></a>
+    <a class="menu__item" href="sustainability.html" data-bg="sustainability"><span class="n">05</span><span class="ttl">サステナビリティ（SDGs・ESG）</span><span class="desc">E・S・G と、情報開示の約束</span></a>
+    <a class="menu__item" href="shop.html" data-bg="shop"><span class="n">06</span><span class="ttl">購入（EC）</span><span class="desc">準備中。販売区分と開始のお知らせ</span></a>
     <a class="menu__item" href="news.html" data-bg="news"><span class="n">07</span><span class="ttl">最新ニュース</span><span class="desc">お知らせ・進捗・NCCC関連・メディア掲載</span></a>
     <a class="menu__item" href="contact.html" data-bg="contact"><span class="n">08</span><span class="ttl">お問い合わせ</span><span class="desc">1つの窓口から、内容に応じて担当へ</span></a>
   </nav>
@@ -70,25 +73,26 @@
 
 <div class="bar" aria-label="状態">
   <span><i class="dot"></i>NCCC 共同検討中 <span class="hide-sm">· 株式会社SANSEI 正会員（2026年9月現在）</span></span>
-  <span class="hide-sm">購入ページ 準備中</span>
+  <span class="hide-sm">購入（EC） 準備中</span>
   <a href="contact.html">お問い合わせ →</a>
 </div>
 <main id="main">
 
+<!-- ★この頁の骨組み：クリームの分割（左＝h1・右＝縦枠に自社の苗ハウス）→ 注記 → 読み物（3段落＋縦枠が節をまたぐ）→ 会社情報の表（描画の面）→ 3本柱（縦枠のカード）→ SANSEIとの関係（俯瞰の面）→ 拠点の数字 → NCCC
+     ★mount／Anthropic の生成り＋セリフの編集的な頁。トップ（全面映像・深緑）とは反対の明るい骨組み。★縦長の写真は全部縦枠 -->
 
-<section class="hero hero--page" aria-labelledby="h1">
-  <div class="hero__media" aria-hidden="true">
-    <!-- ★こころ：A05 メリクロン苗ハウス（会社概要の背景・静止画 2400×1600） -->
-    <img src="assets/img/hero.jpg" alt="">
-  </div>
-  <div>
-    <p class="t-label hero__kicker">01 — About</p>
+<section class="split split--sticky split--cream" aria-labelledby="h1">
+  <div class="split__text">
+    <p class="t-label">01 — About</p>
     <h1 id="h1" class="t-h1">会社概要</h1>
-    <p class="t-lead" style="margin-top:1.2em">桐事業に特化する理由と、会社の情報。</p>
+    <p class="t-lead">桐事業に特化する理由と、会社の情報。</p>
+    <p class="muted">株式会社SANSEIパウロウニア・トメントサは、早生桐（パウロウニア・トメントサ）事業のみを行う会社です。</p>
   </div>
+  <!-- ★縦長＝自社の苗ハウス（実写）。この会社が何を育てているかが一目で分かる写真。★こころ：A05 苗ハウス（縦 1600×2400） -->
+  <figure class="split__media"><img src="assets/img/sk-hero.jpg" alt="早生桐の苗ハウス"><figcaption class="cap">早生桐の苗ハウス · 実写</figcaption></figure>
 </section>
 
-<!-- ★NCCC§4 万能注記（全面カバー版・2026-08-05 制定）。★文面はそのまま。変えたのは「2026年9月現在」と href と色だけ。
+<div class="notice-cream"><!-- ★NCCC§4 万能注記（全面カバー版・2026-08-05 制定）。★文面はそのまま。変えたのは「2026年9月現在」と href と色だけ。
      ★出どころ：メモ\株式会社SANSEI投資案件\九州辻他グループ_CNNN参加\NCCC注記_万能注記_全面カバー版.md
      ★§5：NCCCの名称を使う広報物＝公開前に NCCC（辻田会長・妹尾さん）の内容確認が要る（Hikârư・山内会長） -->
 <div class="notice-wrap">
@@ -107,11 +111,10 @@
   </div>
 </section>
 </div>
+</div>
 
-
-<!-- ビジョン（South Pole / Green Carbon 型：ミッションを厚く）。背景は葉のマクロ -->
-<section class="section section--bg" aria-labelledby="vision">
-  <div class="bgfill" aria-hidden="true"><img src="assets/img/features-bg.jpg" alt="" loading="lazy"><!-- ★こころ：A04 桐の葉マクロ --></div>
+<!-- 桐事業に特化する理由（読み物・South Pole / Green Carbon 型のミッション）。最後の縦枠が次の節へ食い込む -->
+<section class="section section--cream" aria-labelledby="vision" style="padding-bottom:0">
   <div class="head"><p class="t-label">Vision</p><h2 id="vision" class="t-h2">桐事業に特化する理由</h2></div>
   <div class="wrap" style="display:grid;gap:1.4em;max-width:calc(var(--measure) + 2 * var(--gutter))">
     <p class="t-lead reveal">早生桐は、成長速度・土壌適応性・CO₂吸収の可能性において、国内林業に新しい選択肢をもたらす樹種です。</p>
@@ -119,15 +122,21 @@
     <p class="reveal" data-delay="2">私たちは、早生桐という一本の樹種の可能性を、時間をかけて実証していきます。</p>
     <p class="note-s4 reveal" data-delay="3">※「CO₂吸収の可能性」は算定条件下の理論値に基づく見込みであり、NCCCによる認証値ではありません。今後、共同検討の中で実測・検証を進めてまいります。</p>
   </div>
+  <div class="straddle straddle--rev" style="margin-top:clamp(3rem,7vh,5rem)">
+    <!-- ★縦長＝メリクロン苗の培養棚（実写）＝「均一な苗」の根拠。節の境目をまたいで、線の代わりになる -->
+    <figure class="col-figure reveal"><img src="assets/img/sk-features-bg.jpg" alt="メリクロン苗の培養棚" loading="lazy"><figcaption class="cap">メリクロン苗の培養棚 · 実写</figcaption></figure>
+    <p class="muted reveal" data-delay="1" style="padding-bottom:1em">組織培養（メリクロン）で作る均一な苗。品質のばらつきを抑えることが、算定と実測の前提条件を揃えることにつながります。</p>
+  </div>
 </section>
 
-<!-- 会社情報（Green Carbon 型テーブル）。未定は「確認中」バッジ＝憶測で埋めない -->
-<section class="section section--cream" aria-labelledby="info">
+<!-- 会社情報（Green Carbon 型テーブル）。未定は「確認中」バッジ＝憶測で埋めない。描画の面の上 -->
+<section class="section section--bg pad-straddle" aria-labelledby="info">
+  <div class="field" aria-hidden="true"><canvas data-particles></canvas><span class="glyph">S</span></div>
   <div class="head head--split">
     <div><p class="t-label">Company</p><h2 id="info" class="t-h2">会社情報</h2></div>
     <p class="muted">未確定の項目は「確認中」と表示しています。確定次第、更新します。</p>
   </div>
-  <div class="wrap">
+  <div class="wrap" style="max-width:calc(80ch + 2 * var(--gutter))">
     <table class="table reveal">
       <tr><th>商号</th><td>株式会社SANSEIパウロウニア・トメントサ</td></tr>
       <tr><th>本店所在地</th><td><span class="pending">確認中</span></td></tr>
@@ -137,23 +146,25 @@
       <tr><th>事業内容</th><td>早生桐（パウロウニア・トメントサ）の植林・育成・カーボンクレジット関連事業　※桐事業のみ</td></tr>
       <tr><th>植林拠点</th><td>奈良県御杖村 ／ 三重県嬉野</td></tr>
       <tr><th>関連会社</th><td>株式会社SANSEI（兄弟会社）</td></tr>
-      <tr><th>会社概要（PDF）</th><td><span class="pending">準備中</span>　<span class="small muted">※08番：資料ダウンロードはナビに出さず、ここに1本置く</span></td></tr>
+      <tr><th>会社概要（PDF）</th><td><span class="pending">準備中</span></td></tr>
     </table>
   </div>
 </section>
 
-<!-- 事業内容の3本柱（Green Carbon 型の項目立てを桐専業向けに3本へ）。背景つきカード -->
-<section class="section" aria-labelledby="biz">
+<!-- 事業内容の3本柱（Green Carbon 型の項目立てを桐専業向けに3本へ）。★縦枠のカード（Cuberto の2列ずらしを3列に） -->
+<section class="section section--cream" aria-labelledby="biz">
   <div class="head"><p class="t-label">Business</p><h2 id="biz" class="t-h2">事業内容</h2></div>
-  <div class="grid grid--3">
-    <div class="tile-bg reveal"><img src="assets/img/project-mitsue.jpg" alt="" loading="lazy"><span class="n">01</span><h3 class="t-h3">早生桐の植林・育成</h3><p>奈良県御杖村・三重県嬉野の2拠点で、メリクロン統一苗による均一な植林・育成を行っています。</p></div>
-    <div class="tile-bg reveal" data-delay="1"><img src="assets/img/tl/tl-0920-2.jpg" alt="" loading="lazy"><span class="n">02</span><h3 class="t-h3">カーボンクレジット関連事業</h3><p>NCCCとの共同検討を通じ、早生桐のCO₂吸収量算定・方法論の確立を目指しています。</p></div>
-    <div class="tile-bg reveal" data-delay="2"><img src="assets/img/hero.jpg" alt="" loading="lazy"><span class="n">03</span><h3 class="t-h3">株式会社SANSEIグループとの連携</h3><p>兄弟会社である株式会社SANSEIの知見・ネットワークを活かし、事業を推進しています。</p></div>
+  <div class="offset offset--3">
+    <div class="card reveal"><img src="assets/img/project-mitsue.jpg" alt="" loading="lazy"><div class="card__txt"><span class="t-label">01</span><h3 class="t-h3">早生桐の植林・育成</h3><p class="small">奈良県御杖村・三重県嬉野の2拠点で、メリクロン統一苗による均一な植林・育成を行っています。</p></div></div>
+    <div class="card reveal" data-delay="1"><img src="assets/img/tl/tl-0901-2.jpg" alt="" loading="lazy"><div class="card__txt"><span class="t-label">02</span><h3 class="t-h3">カーボンクレジット関連事業</h3><p class="small">NCCCとの共同検討を通じ、早生桐のCO₂吸収量算定・方法論の確立を目指しています。</p></div></div>
+    <div class="card reveal" data-delay="2"><img src="assets/img/hero.jpg" alt="" loading="lazy"><div class="card__txt"><span class="t-label">03</span><h3 class="t-h3">株式会社SANSEIグループとの連携</h3><p class="small">兄弟会社である株式会社SANSEIの知見・ネットワークを活かし、事業を推進しています。</p></div></div>
   </div>
+  <div class="wrap" style="margin-top:clamp(4rem,10vw,9rem)"><p class="note-s4">※「CO₂吸収量算定・方法論の確立」はNCCCとの共同検討の目標であり、現時点でNCCCによる認定・認証は行われていません。</p></div>
 </section>
 
-<!-- SANSEIグループとの関係 -->
-<section class="section section--cream" aria-labelledby="group">
+<!-- SANSEIグループとの関係（俯瞰の面の上） -->
+<section class="section section--bg" aria-labelledby="group">
+  <div class="bgfill" aria-hidden="true"><img src="assets/img/tl/tl-0921-2.jpg" alt="" loading="lazy"></div>
   <div class="head"><p class="t-label">Group</p><h2 id="group" class="t-h2">株式会社SANSEIとの関係</h2></div>
   <div class="wrap" style="display:grid;gap:1.2em;max-width:calc(var(--measure) + 2 * var(--gutter))">
     <p class="t-lead reveal">株式会社SANSEIパウロウニア・トメントサは、早生桐の植林・カーボンクレジット事業を専門に行う、株式会社SANSEIの兄弟会社です。</p>
@@ -163,9 +174,11 @@
 </section>
 
 <!-- 拠点（South Pole 型 Locations）：数字＋出典行 -->
-<section class="section section--bg" aria-labelledby="loc">
-  <div class="bgfill" aria-hidden="true"><img src="assets/img/project-ureshino.jpg" alt="" loading="lazy"><!-- ★こころ：A03 嬉野全景 --></div>
-  <div class="head"><p class="t-label">Locations</p><h2 id="loc" class="t-h2">拠点</h2></div>
+<section class="section section--cream" aria-labelledby="loc">
+  <div class="head head--split">
+    <div><p class="t-label">Locations</p><h2 id="loc" class="t-h2">拠点</h2></div>
+    <p class="muted">植林地の地図・歩みは植林プロジェクトのページに。</p>
+  </div>
   <div class="figures">
     <div class="figure reveal"><p class="t-num">20<sup>ha</sup></p><p class="figure__what">奈良県御杖村プロジェクト — 20,000本（計画）</p><p class="figure__src">Sources: souseikiri.jp 植林プロジェクト記録</p></div>
     <div class="figure reveal" data-delay="1"><p class="t-num">20<sup>ha</sup></p><p class="figure__what">三重県嬉野プロジェクト — 20,000本（計画）</p><p class="figure__src">Sources: 同上</p></div>
@@ -174,7 +187,8 @@
 </section>
 
 <!-- NCCCについて（§4 使用可能表現をここに正式配置） -->
-<section class="section section--cream" id="nccc" aria-labelledby="nccc-h">
+<section class="section section--bg" id="nccc" aria-labelledby="nccc-h">
+  <div class="field" aria-hidden="true"><canvas data-particles></canvas><span class="glyph">N</span></div>
   <div class="head"><p class="t-label">NCCC</p><h2 id="nccc-h" class="t-h2">NCCCについて</h2></div>
   <div class="wrap" style="display:grid;gap:1.2em;max-width:calc(var(--measure) + 2 * var(--gutter))">
     <p class="t-lead reveal">株式会社SANSEIはNCCC（一社ナチュラルキャピタルクレジットコンソーシアム）に加盟し、早生桐に関するCO₂吸収量の算定方法、方法論及び制度適合性について共同で検討を進めています。</p>
@@ -184,9 +198,9 @@
 </section>
 
 </main>
-<!-- ★フッター：07番の4カラム＋グラデ線＋状態バッジ。背景にも写真（裸の文字を作らない） -->
+<!-- ★フッター：07番の4カラム＋状態バッジ。★上の線は引かない＝背景の写真（横長・植林地の俯瞰）の面で受ける。★リンク文言は08番のナビ8本と同じ -->
 <footer class="footer">
-  <div class="footer__bg" aria-hidden="true"><img src="assets/img/tl/tl-0920-1.jpg" alt="" loading="lazy"><!-- ★こころ：A07 フッター背景（夕方の植林地・低彩度） --></div>
+  <div class="footer__bg" aria-hidden="true"><img src="assets/img/tl/tl-0921-5.jpg" alt="" loading="lazy"><!-- ★こころ：A07 フッター背景（夕方の植林地・横長・低彩度）。今は作業道の俯瞰 --></div>
   <div class="footer__grid">
     <div>
       <p class="wm">SANSEI <em class="t-en">Paulownia Tomentosa</em><small>株式会社SANSEIパウロウニア・トメントサ</small></p>
@@ -199,8 +213,8 @@
         <li><a href="paulownia.html">早生桐について</a></li>
         <li><a href="carbon-credit.html">カーボンクレジットの取組</a></li>
         <li><a href="project.html">植林プロジェクト</a></li>
-        <li><a href="sustainability.html">サステナビリティ</a></li>
-        <li><a href="shop.html">購入（準備中）</a></li>
+        <li><a href="sustainability.html">サステナビリティ（SDGs・ESG）</a></li>
+        <li><a href="shop.html">購入（EC）<span class="small muted">・準備中</span></a></li>
       </ul>
     </div>
     <div>
@@ -221,7 +235,7 @@
   </div>
   <div class="footer__copy">
     <span>© 2026 株式会社SANSEIパウロウニア・トメントサ</span>
-    <span>仮公開版（2026-09-10 19:38）· 映像・画像は差し替え予定</span>
+    <span>仮公開版（2026-09-10 20:26）· 映像・画像・装飾文字は差し替え予定</span>
   </div>
 </footer>
 <script src="assets/js/site.js" defer></script>

@@ -1,15 +1,18 @@
-<!-- meta {"slug":"shop","title":"購入（準備中）","desc":"購入ページは準備中です。販売を検討している区分（苗木／桐材・製品／その他）と、販売開始のお知らせ登録。"} -->
+<!-- meta {"slug":"shop","title":"購入（EC）","desc":"購入（EC）ページは準備中です。販売を検討している区分（苗木／桐材・製品／その他）と、販売開始のお知らせ登録。"} -->
+<!-- ★この頁の骨組み：分割（左＝状態そのものを見出しに「Coming soon」＝Jacky Winter 型／右＝縦枠に苗の実写）→ 注記 → 区分3つ（縦枠のカード・写真の無い区分は描画の面）→ 登録 → 流れ3段
+     ★ECは何を売るか未決（判断待ち②）。販売確定と読める文は書かない -->
 
-<section class="hero hero--page" aria-labelledby="h1">
-  <div class="hero__media" aria-hidden="true">
-    <!-- ★こころ：A09 商品イメージ（苗木・桐材の質感・2400×1600） -->
-    <img src="assets/img/tl/tl-0921-2.jpg" alt="">
+<section class="split split--sticky" aria-labelledby="h1">
+  <div class="split__text">
+    <p class="t-label">06 — Shop · EC</p>
+    <!-- ★こころ：A14 装飾文字「Coming soon」。今は文字組みで代用 -->
+    <p class="t-display hero__word" aria-hidden="true">Coming <em>soon</em></p>
+    <h1 id="h1" class="t-h1">購入（EC）</h1>
+    <p class="t-lead">現在、準備中です。販売の区分と方式を検討しています。開始時に最新ニュースでお知らせします。</p>
+    <p><span class="pending">準備中 · 2026年9月現在</span></p>
   </div>
-  <div>
-    <p class="t-label hero__kicker">06 — Shop · Coming soon</p>
-    <h1 id="h1" class="t-h1">購入（準備中）</h1>
-    <p class="t-lead" style="margin-top:1.2em">販売の区分と方式を検討しています。開始時に最新ニュースでお知らせします。</p>
-  </div>
+  <!-- ★縦長＝販売を検討している苗（ポット・実写）。★こころ：A09 商品イメージ（縦 1600×2400） -->
+  <figure class="split__media"><img src="assets/img/sk-cta-bg.jpg" alt="早生桐の苗（ポット）"><figcaption class="cap">早生桐の苗 · 実写</figcaption></figure>
 </section>
 
 {{notice}}
@@ -20,12 +23,13 @@
     <div><p class="t-label">Categories · 検討中</p><h2 id="cat" class="t-h2">販売を検討している区分</h2></div>
     <p class="muted">いずれも検討中であり、販売を確定したものではありません。価格・数量は未定です。</p>
   </div>
-  <div class="grid grid--3">
-    <div class="tile-bg reveal"><img src="assets/img/hero.jpg" alt="" loading="lazy"><span class="n">検討中 01</span><h3 class="t-h3">苗木</h3><p>メリクロン統一苗。植林をお考えの方・自治体向けの供給を検討しています。</p></div>
-    <div class="tile-bg reveal" data-delay="1"><img src="assets/img/tl/tl-0901-2.jpg" alt="" loading="lazy"><span class="n">検討中 02</span><h3 class="t-h3">桐材・製品</h3><p>収穫後の桐材と、それを用いた製品。初回収穫は計画上2031年以降です。</p></div>
-    <div class="tile-bg reveal" data-delay="2"><img src="assets/img/project-mitsue.jpg" alt="" loading="lazy"><span class="n">検討中 03</span><h3 class="t-h3">その他</h3><p>見学・体験など、植林地と関わる形を検討しています。</p></div>
+  <div class="offset offset--3">
+    <div class="card reveal"><img src="assets/img/contact-bg.jpg" alt="" loading="lazy"><div class="card__txt"><span class="t-label">検討中 01</span><h3 class="t-h3">苗木</h3><p class="small">メリクロン統一苗。植林をお考えの方・自治体向けの供給を検討しています。</p></div></div>
+    <!-- ★桐材の写真は無い（収穫は計画上2031年以降）。写真で誤魔化さず描画の面。★こころ：A09-2 桐材の木目（縦） -->
+    <div class="card card--field reveal" data-delay="1"><span class="glyph" aria-hidden="true">木</span><div class="card__txt"><span class="t-label">検討中 02</span><h3 class="t-h3">桐材・製品</h3><p class="small">収穫後の桐材と、それを用いた製品。初回収穫は計画上2031年以降です。</p></div></div>
+    <div class="card reveal" data-delay="2"><img src="assets/img/tl/tl-0920-3.jpg" alt="" loading="lazy"><div class="card__txt"><span class="t-label">検討中 03</span><h3 class="t-h3">その他</h3><p class="small">見学・体験など、植林地と関わる形を検討しています。</p></div></div>
   </div>
-  <div class="wrap" style="margin-top:2em"><p class="note-s4">※上記は検討中の区分であり、販売・収益・投資成果を保証するものではなく、投資の勧誘を目的とするものでもありません。</p></div>
+  <div class="wrap" style="margin-top:clamp(4rem,10vw,9rem)"><p class="note-s4">※上記は検討中の区分であり、販売・収益・投資成果を保証するものではなく、投資の勧誘を目的とするものでもありません。</p></div>
 </section>
 
 <!-- 開始のお知らせ登録（送信先は未接続：mailto） -->
@@ -44,10 +48,10 @@
   </div>
 </section>
 
-<!-- 購入までの流れ（予定） -->
+<!-- 購入までの流れ（予定・横並び3段） -->
 <section class="section section--cream" aria-labelledby="flow">
   <div class="head"><p class="t-label">Flow · 予定</p><h2 id="flow" class="t-h2">購入までの流れ（予定）</h2></div>
-  <div class="steps">
+  <div class="steps steps--row">
     <div class="step reveal"><div><h3 class="t-h3">区分と方式の確定</h3><p>販売する区分と、サイト上での購入方式を確定します。</p></div></div>
     <div class="step reveal" data-delay="1"><div><h3 class="t-h3">販売開始のお知らせ</h3><p>最新ニュースと、登録いただいた方へのメールでお知らせします。</p></div></div>
     <div class="step reveal" data-delay="2"><div><h3 class="t-h3">購入・お届け</h3><p>区分ごとの条件（数量・時期・配送）を明記した上で承ります。</p></div></div>
