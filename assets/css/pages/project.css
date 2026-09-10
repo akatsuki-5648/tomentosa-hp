@@ -1,0 +1,4 @@
+/* project.css ── 植林プロジェクト固有 */
+.page-project .hero__word{font-size:clamp(3rem,9.5vw,9rem)}
+.page-project .strip > *{flex-basis:min(82vw,460px)}
+.page-project .offset .card .t-h2{font-size:clamp(1.5rem,2.6vw,2.4rem)}

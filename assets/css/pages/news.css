@@ -1,0 +1,3 @@
+/* news.css ── 最新ニュース固有（左ペイン＝02番） */
+.page-news .pane a[aria-current]{color:var(--leaf)}
+.page-news .log__item{scroll-margin-top:calc(var(--nav-h) + 1rem)}

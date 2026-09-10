@@ -1,0 +1,3 @@
+/* sustainability.css ── E/S/G 固有 */
+.page-sustainability .hero__word{letter-spacing:-.02em}
+.page-sustainability .tile-bg ul li::before{content:"— ";color:var(--leaf)}

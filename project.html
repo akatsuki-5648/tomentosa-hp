@@ -1,388 +1,221 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>植林プロジェクト｜株式会社SANSEIパウロウニア・トメントサ</title>
-<meta name="description" content="京都皇帝早生桐による奈良県御杖村・三重県嬉野の植林プロジェクト。40ha・40,000本、国内最大規模の実績。メリクロン統一苗によるスマート林業。">
-<link rel="stylesheet" href="style.css">
-<!-- souseikiri（GitHub: izumoitachi-gif/souseikiri-hp）をそのまま差し替え表示するための専用フォント・CSS -->
+<meta name="description" content="奈良県御杖村・三重県嬉野の2拠点、それぞれ20ha・20,000本の規模で進める早生桐の植林プロジェクト。2023年8月の皆伐開始から地拵えまでの歩み。">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="植林プロジェクト｜株式会社SANSEIパウロウニア・トメントサ">
+<meta property="og:description" content="奈良県御杖村・三重県嬉野の2拠点、それぞれ20ha・20,000本の規模で進める早生桐の植林プロジェクト。2023年8月の皆伐開始から地拵えまでの歩み。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/og.jpg"><!-- ★こころ：A10 OG画像 1200×630（未納品・今は無い） -->
+<meta name="theme-color" content="#0c1510">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="souseikiri-assets/style.css">
-<!-- 地図: Leaflet.js + OpenStreetMap（APIキー不要でピン・標準ズームコントロール・ホイールだけでズーム可能な地図を実現） -->
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pages/project.css">
+<!-- ★生成：build.py  2026-09-10 19:38  ★本文は _src/pages/project.html を直す（このファイルを直接編集しない） -->
 </head>
-<body>
-
-<header class="navi">
-  <div class="navi-in">
-    <a href="index.html" class="navi-logo">SANSEI<br>Paulownia Tomentosa</a>
-    <nav class="navi-links">
-      <a href="about.html">会社概要</a>
-      <a href="paulownia.html">早生桐について</a>
-      <a href="carbon-credit.html">カーボンクレジットの取組</a>
-      <a href="project.html">植林プロジェクト</a>
-      <a href="news.html">最新ニュース</a>
-      <a href="contact.html">お問い合わせ</a>
-    </nav>
-    <button class="navi-menu-button" aria-label="メニュー"><span></span><span></span><span></span></button>
-  </div>
+<body class="page-project">
+<a class="sr-only" href="#main">本文へ</a>
+<div class="progress" aria-hidden="true"></div>
+<!-- ★ナビ＝08番のナビ8本。形＝番号付き上部バー（Unseen型）× 全画面メニュー（Scout型）× 項目に説明文（mount型）× ホバーで背景追従 -->
+<header class="nav" id="nav">
+  <a class="nav__brand" href="index.html" aria-label="株式会社SANSEIパウロウニア・トメントサ トップ">
+    <span class="wm">SANSEI <em class="t-en">Paulownia Tomentosa</em><small>株式会社SANSEIパウロウニア・トメントサ</small></span>
+  </a>
+  <nav class="nav__list" aria-label="主ナビ">
+    <a href="about.html" data-slug="about" data-n="01">会社概要</a>
+    <a href="paulownia.html" data-slug="paulownia" data-n="02">早生桐について</a>
+    <a href="carbon-credit.html" data-slug="carbon-credit" data-n="03">カーボンクレジットの取組</a>
+    <a href="project.html" data-slug="project" data-n="04" aria-current="page">植林プロジェクト</a>
+    <a href="sustainability.html" data-slug="sustainability" data-n="05">サステナビリティ</a>
+    <a href="shop.html" data-slug="shop" data-n="06">購入</a>
+    <a href="news.html" data-slug="news" data-n="07">最新ニュース</a>
+    <a href="contact.html" data-slug="contact" data-n="08">お問い合わせ</a>
+  </nav>
+  <button class="nav__burger" aria-expanded="false" aria-controls="menu"><span class="t-label t-label--cream">Menu</span><span class="lines" aria-hidden="true"></span></button>
 </header>
 
-<main>
-
-  <!--
-    以下、souseikiri（GitHub: izumoitachi-gif/souseikiri-hp）のindex.htmlをそのまま移植。
-    パパ指示「森林プロジェクトのページをそのまま https://github.com/izumoitachi-gif/souseikiri-hp に差し替えろ」
-    に基づき、hero〜ctaの全セクションを .souseikiri-embed でスコープした上でそのまま使用する。
-    差分：img/video の src を souseikiri-assets/ 配下に変更、CTA導線をトメントサ自ページ(contact.html)に変更。
-  -->
-  <div class="souseikiri-embed">
-
-    <!-- ========== HERO ========== -->
-    <section class="hero" id="hero" style="background-image:url('souseikiri-assets/images/hero.jpg');">
-      <div class="hero-overlay"></div>
-      <div class="hero-content">
-        <p class="hero-sub">京都皇帝早生桐 植林プロジェクト</p>
-        <h1>ここが変わる。<br>荒廃地を、資産に。</h1>
-        <p class="hero-desc">奈良・三重 2拠点 40ha / 40,000本<br>国内早生桐 実績最大規模</p>
-        <a href="#timeline" class="btn-scroll">プロジェクトを見る ↓</a>
-      </div>
-      <div class="diagonal-bottom"></div>
-    </section>
-
-    <!-- ========== TIMELINE ========== -->
-    <section class="timeline" id="timeline">
-      <div class="section-inner">
-        <h2 class="section-title">プロジェクトの歩み</h2>
-        <div class="timeline-track">
-
-          <div class="timeline-item done">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="tl-year">2023年 8月</span>
-              <p>皆伐直後<br><small>奈良県御杖村 — 伐採開始</small></p>
-            </div>
-            <div class="tl-photos single">
-              <img src="souseikiri-assets/images/tl-0801-1.jpg" alt="2023年8月 皆伐直後">
-            </div>
-          </div>
-
-          <div class="timeline-item done">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="tl-year">2023年 9月上旬</span>
-              <p>皆伐初期<br><small>伐採作業 進行中</small></p>
-            </div>
-            <div class="tl-photos">
-              <div class="photo-slider">
-                <div class="photo-slides">
-                  <img class="slide-img active" src="souseikiri-assets/images/tl-0901-1.jpg" alt="皆伐初期 1">
-                  <img class="slide-img" src="souseikiri-assets/images/tl-0901-2.jpg" alt="皆伐初期 2">
-                  <img class="slide-img" src="souseikiri-assets/images/tl-0901-3.jpg" alt="皆伐初期 3">
-                </div>
-                <button class="slide-prev" aria-label="前へ">&#8249;</button>
-                <button class="slide-next" aria-label="次へ">&#8250;</button>
-                <div class="slide-dots">
-                  <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item done">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="tl-year">2023年 9月下旬</span>
-              <p>皆伐中<br><small>大規模伐採 本格化</small></p>
-            </div>
-            <div class="tl-photos">
-              <div class="photo-slider">
-                <div class="photo-slides">
-                  <img class="slide-img active" src="souseikiri-assets/images/tl-0920-1.jpg" alt="皆伐中 1">
-                  <img class="slide-img" src="souseikiri-assets/images/tl-0920-2.jpg" alt="皆伐中 2">
-                  <img class="slide-img" src="souseikiri-assets/images/tl-0920-3.jpg" alt="皆伐中 3">
-                </div>
-                <button class="slide-prev" aria-label="前へ">&#8249;</button>
-                <button class="slide-next" aria-label="次へ">&#8250;</button>
-                <div class="slide-dots">
-                  <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item done">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="tl-year">2023年 9月下旬</span>
-              <p>皆伐中旬<br><small>伐採作業 最終段階</small></p>
-            </div>
-            <div class="tl-photos">
-              <div class="photo-slider">
-                <div class="photo-slides">
-                  <img class="slide-img active" src="souseikiri-assets/images/tl-0921-1.jpg" alt="皆伐中旬 1">
-                  <img class="slide-img" src="souseikiri-assets/images/tl-0921-2.jpg" alt="皆伐中旬 2">
-                  <img class="slide-img" src="souseikiri-assets/images/tl-0921-3.jpg" alt="皆伐中旬 3">
-                  <img class="slide-img" src="souseikiri-assets/images/tl-0921-4.jpg" alt="皆伐中旬 4">
-                  <img class="slide-img" src="souseikiri-assets/images/tl-0921-5.jpg" alt="皆伐中旬 5">
-                </div>
-                <button class="slide-prev" aria-label="前へ">&#8249;</button>
-                <button class="slide-next" aria-label="次へ">&#8250;</button>
-                <div class="slide-dots">
-                  <span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item done">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="tl-year">2024年</span>
-              <p>用地確定<br><small>奈良県御杖村 / 三重県嬉野</small></p>
-            </div>
-          </div>
-
-          <div class="timeline-item done">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="tl-year">2025年</span>
-              <p>既存木 伐採完了</p>
-            </div>
-          </div>
-
-          <div class="timeline-item current">
-            <div class="timeline-dot pulse"></div>
-            <div class="timeline-content">
-              <span class="tl-year">2026年 ← 今ここ</span>
-              <p>地拵え<br><small>植栽に向けた地面整備</small></p>
-            </div>
-            <div class="tl-photos single">
-              <div class="video-seq">
-                <video id="jikoshira-video"
-                       src="souseikiri-assets/videos/jikoshira-1.mp4"
-                       autoplay muted playsinline>
-                </video>
-                <div class="video-seq-dots">
-                  <span class="vdot active"></span>
-                  <span class="vdot"></span>
-                  <span class="vdot"></span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item future">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="tl-year">2026年</span>
-              <p>植栽開始<br><small>メリクロン統一苗 40,000本</small></p>
-            </div>
-          </div>
-
-          <div class="timeline-item future">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="tl-year">2031年</span>
-              <p>初回収穫<br><small>5年成木サイクル完了</small></p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-      <div class="diagonal-bottom-rev"></div>
-    </section>
-
-    <!-- ========== 2拠点 ========== -->
-    <section class="locations" id="locations">
-      <div class="section-inner">
-        <h2 class="section-title">2拠点の概要</h2>
-
-        <!-- 地図の実装履歴（2026-07-22）:
-             ①SVG自作地図 → ②Googleマップ非公式embed(?q=...&output=embed、クリックで別窓に飛ぶだけの静的画像同然だった)
-             → ③Google公式pb形式embed(操作はできたがCtrl+スクロールでしかズームできない仕様が残った)
-             → ④現行: Leaflet.js + OpenStreetMap。APIキー完全不要のまま、ピン（マーカー）・標準ズームコントロール
-             （+/-ボタン）・ホイールだけで（Ctrl不要）ズームできる、本当にデフォルトの地図体験を実現。
-             ①②③のバージョンはgit履歴にそのまま残っているのでいつでも比較・差し戻し可能。 -->
-        <div class="gmap-wrap">
-          <div class="gmap-item">
-            <h4>奈良県 御杖村</h4>
-            <div class="gmap-map" id="map-udanogimi" data-lat="34.4880933" data-lng="136.1659914" data-label="奈良県御杖村"></div>
-          </div>
-          <div class="gmap-item">
-            <h4>三重県 嬉野</h4>
-            <div class="gmap-map" id="map-ureshino" data-lat="34.6254342" data-lng="136.4807749" data-label="三重県松阪市嬉野町"></div>
-          </div>
-        </div>
-
-        <div class="location-cards">
-
-          <div class="loc-card">
-            <div class="loc-body">
-              <h3>奈良県 御杖村</h3>
-              <div class="loc-numbers">
-                <span class="num">20<small>ha</small></span>
-                <span class="num">20,000<small>本</small></span>
-              </div>
-            </div>
-          </div>
-
-          <div class="loc-card">
-            <div class="loc-body">
-              <h3>三重県 嬉野</h3>
-              <div class="loc-numbers">
-                <span class="num">20<small>ha</small></span>
-                <span class="num">20,000<small>本</small></span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-        <div class="total-bar">
-          合計 <strong>40ha・40,000本</strong>　国内早生桐 実績最大規模
-        </div>
-      </div>
-      <div class="diagonal-bottom"></div>
-    </section>
-
-    <!-- ========== 3つの差別化 ========== -->
-    <section class="features" id="features" style="background-image:url('souseikiri-assets/images/features-bg.jpg');">
-      <div class="features-overlay"></div>
-      <div class="section-inner">
-        <h2 class="section-title light">SANSEIの3つの強み</h2>
-        <div class="feature-cards">
-
-          <div class="feat-card">
-            <div class="feat-icon">🌱</div>
-            <h3>メリクロン統一苗</h3>
-            <p>組織培養技術による均一クローン苗。品質のばらつきゼロ。種苗登録申請中。</p>
-          </div>
-
-          <div class="feat-card">
-            <div class="feat-icon">🛰</div>
-            <h3>20ha 一体管理</h3>
-            <p>広大な一体地をドローン・AI管理で効率運用。スマート林業を実践。</p>
-          </div>
-
-          <div class="feat-card">
-            <div class="feat-icon">📜</div>
-            <h3>種苗登録 申請中</h3>
-            <p>京都皇帝早生桐の品種を国に登録申請中。登録後は30年間の独占的な繁殖・販売権が生まれる。</p>
-          </div>
-
-        </div>
-      </div>
-      <div class="diagonal-bottom-rev"></div>
-    </section>
-
-    <!-- ========== 数字で語る ========== -->
-    <section class="numbers" id="numbers">
-      <div class="section-inner">
-        <h2 class="section-title">数字で見る早生桐</h2>
-        <div class="number-grid">
-          <div class="num-item">
-            <span class="big-num">90<small>t</small></span>
-            <p>CO₂吸収量<br><small>ha/年（GPP）</small></p>
-          </div>
-          <div class="num-item">
-            <span class="big-num">5<small>年</small></span>
-            <p>成木サイクル<br><small>スギの1/10</small></p>
-          </div>
-          <div class="num-item">
-            <span class="big-num">40,000<small>本</small></span>
-            <p>植栽本数<br><small>国内実績最大</small></p>
-          </div>
-          <div class="num-item">
-            <span class="big-num">50<small>カ国</small></span>
-            <p>WeGrow展開国<br><small>500ha超</small></p>
-          </div>
-        </div>
-        <p class="nccc-note" style="max-width:640px;margin:2.4rem auto 0;">
-          ※CO₂吸収量・WeGrow展開国等の数値は算定条件下の理論値・参考情報であり、NCCCによる認証値ではありません。
-        </p>
-      </div>
-      <div class="diagonal-bottom"></div>
-    </section>
-
-    <!-- ========== CTA ========== -->
-    <section class="cta" id="cta" style="background-image:url('souseikiri-assets/images/cta-bg.jpg');">
-      <div class="cta-overlay"></div>
-      <div class="section-inner">
-        <h2>お問い合わせはこちら</h2>
-        <a href="contact.html" class="btn-cta">お問い合わせ</a>
-      </div>
-    </section>
-
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__bg" aria-hidden="true">
+    <!-- ★こころ：A12 メニュー背景8枚（各項目の世界観）。今は植林地の実写を仮置き -->
+    <img data-bg="about" src="assets/img/hero.jpg" alt="">
+    <img data-bg="paulownia" src="assets/img/features-bg.jpg" alt="">
+    <img data-bg="carbon-credit" src="assets/img/tl/tl-0920-2.jpg" alt="">
+    <img data-bg="project" src="assets/img/project-mitsue.jpg" alt="">
+    <img data-bg="sustainability" src="assets/img/tl/tl-0921-3.jpg" alt="">
+    <img data-bg="shop" src="assets/img/tl/tl-0921-2.jpg" alt="">
+    <img data-bg="news" src="assets/img/timeline-current-1.jpg" alt="">
+    <img data-bg="contact" src="assets/img/contact-bg.jpg" alt="">
   </div>
-  <!-- ここまで souseikiri 移植部分 -->
+  <nav class="menu__list" aria-label="全画面メニュー">
+    <a class="menu__item" href="about.html" data-bg="about"><span class="n">01</span><span class="ttl">会社概要</span><span class="desc">桐事業に特化する会社の姿勢と、会社情報</span></a>
+    <a class="menu__item" href="paulownia.html" data-bg="paulownia"><span class="n">02</span><span class="ttl">早生桐について</span><span class="desc">樹種の特性・数字・よくある質問</span></a>
+    <a class="menu__item" href="carbon-credit.html" data-bg="carbon-credit"><span class="n">03</span><span class="ttl">カーボンクレジットの取組</span><span class="desc">NCCCとの共同検討の位置づけ</span></a>
+    <a class="menu__item" href="project.html" data-bg="project"><span class="n">04</span><span class="ttl">植林プロジェクト</span><span class="desc">奈良県御杖村・三重県嬉野の2拠点</span></a>
+    <a class="menu__item" href="sustainability.html" data-bg="sustainability"><span class="n">05</span><span class="ttl">サステナビリティ</span><span class="desc">E・S・G と、情報開示の約束</span></a>
+    <a class="menu__item" href="shop.html" data-bg="shop"><span class="n">06</span><span class="ttl">購入</span><span class="desc">準備中。販売区分と開始のお知らせ</span></a>
+    <a class="menu__item" href="news.html" data-bg="news"><span class="n">07</span><span class="ttl">最新ニュース</span><span class="desc">お知らせ・進捗・NCCC関連・メディア掲載</span></a>
+    <a class="menu__item" href="contact.html" data-bg="contact"><span class="n">08</span><span class="ttl">お問い合わせ</span><span class="desc">1つの窓口から、内容に応じて担当へ</span></a>
+  </nav>
+  <aside class="menu__side">
+    <span class="status">NCCC 共同検討中 · 2026</span>
+    <p class="addr">株式会社SANSEIパウロウニア・トメントサ<br>早生桐（パウロウニア・トメントサ）事業専業<br>植林拠点：奈良県御杖村 ／ 三重県嬉野</p>
+  </aside>
+</div>
+
+<div class="bar" aria-label="状態">
+  <span><i class="dot"></i>NCCC 共同検討中 <span class="hide-sm">· 株式会社SANSEI 正会員（2026年9月現在）</span></span>
+  <span class="hide-sm">購入ページ 準備中</span>
+  <a href="contact.html">お問い合わせ →</a>
+</div>
+<main id="main">
+
+
+<section class="hero" aria-labelledby="h1">
+  <div class="hero__media" aria-hidden="true">
+    <!-- ★こころ：A02 御杖村 植林地の全景（ドローン・早朝・2400×1600） -->
+    <img src="assets/img/project-mitsue.jpg" alt="">
+  </div>
+  <div>
+    <p class="t-label hero__kicker">04 — Project</p>
+    <p class="t-display hero__word" aria-hidden="true">Mitsue<em> · </em>Ureshino</p>
+    <div class="hero__copy">
+      <h1 id="h1" class="t-h1">植林プロジェクト</h1>
+      <p class="t-lead">奈良県御杖村・三重県嬉野。2つの拠点で、伐採から地拵え、そして植栽へ。</p>
+    </div>
+  </div>
+  <div class="hero__cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+</section>
+
+<!-- ★NCCC§4 万能注記（全面カバー版・2026-08-05 制定）。★文面はそのまま。変えたのは「2026年9月現在」と href と色だけ。
+     ★出どころ：メモ\株式会社SANSEI投資案件\九州辻他グループ_CNNN参加\NCCC注記_万能注記_全面カバー版.md
+     ★§5：NCCCの名称を使う広報物＝公開前に NCCC（辻田会長・妹尾さん）の内容確認が要る（Hikârư・山内会長） -->
+<div class="notice-wrap">
+<section class="nccc-notice-2026" data-collapsed="0">
+  <p class="nccc-notice-2026__head"><span>■</span>早生桐に関する記載についての重要なお知らせ<span class="tgl">閉じる</span></p>
+  <div class="nccc-notice-2026__body">
+    <p class="nccc-notice-2026__date">2026年9月現在</p>
+    <p>株式会社SANSEIは、NCCC（一社ナチュラルキャピタルクレジットコンソーシアム）に加盟し、早生桐に関するCO₂吸収量の算定方法、方法論および制度適合性について、NCCCと<strong>共同で検討を進めています</strong>。</p>
+    <p>本お知らせは、本ページを含む当サイトの早生桐に関する記載全般に適用されます。対象となるのは、<strong>本文、見出し、図表、グラフ、画像、動画、数値およびこれらに付随する説明その他一切の表示</strong>です。</p>
+    <p>これらに掲載しているCO₂吸収量、炭素固定量、成長速度、伐採年数、木材価値、カーボンクレジット創出可能性、収益および投資に関する数値・記述は、いずれも当社が本日時点で保有する情報に基づく参考値です。<strong>NCCCがこれらを認証または保証したものではありません</strong>。カーボンクレジットとしての認証可能性および方法論が成立するか否かについても<strong>本日時点では未確定</strong>であり、今後の調査、実測および審査結果に基づいて判断されます。</p>
+    <p>当サイトには、<strong>異なる算定条件、測定時点、樹齢または比較対象に基づく複数の数値が併記されている場合があります</strong>。これらの数値は、比較対象、植栽密度、樹齢、地域差および枯死率などの条件によって変動するものであり、算定条件および実測方法の統一的な確認・精査を、現在NCCCと共同で進めております。</p>
+    <p>また、事例、実績、導入例または体験談として記載しているものを含め、<strong>出典および実施主体の確認を進めており、確認が取れ次第、記載を改めてまいります</strong>。当サイトに記載する認証制度、研究機関その他の第三者の名称は、制度や基準を説明する目的で用いたものであり、<strong>当該第三者が当社の事業、数値または取組を承認、推奨もしくは保証していることを示すものではありません</strong>。</p>
+    <p>当サイトの記載は、<strong>特定の収益、投資成果またはクレジットの取得を保証するものではなく、投資の勧誘を目的とするものでもありません</strong>。<strong>当サイトの記載内容と本お知らせの内容が異なる場合は、本お知らせの記載が優先します</strong>。記載内容は今後の検証結果に応じて変更または削除する場合があります。</p>
+    <p>本件に関するお問い合わせは、<a href="contact.html">お問い合わせフォーム</a>よりご連絡ください。</p>
+    <p class="nccc-notice-2026__sign">株式会社SANSEI</p>
+  </div>
+</section>
+</div>
+
+
+<!-- 2拠点の全体像（Green Carbon 型：全体サマリを先に） -->
+<section class="section section--cream" aria-labelledby="sum">
+  <div class="head"><p class="t-label">Overview</p><h2 id="sum" class="t-h2">2拠点の概要</h2></div>
+  <div class="figures">
+    <div class="figure reveal"><p class="t-num">40<sup>ha</sup></p><p class="figure__what">合計植林面積</p><p class="figure__src">Sources: souseikiri.jp 植林プロジェクト記録</p></div>
+    <div class="figure reveal" data-delay="1"><p class="t-num">40,000<sup>本</sup></p><p class="figure__what">合計植栽本数（計画）</p><p class="figure__src">Sources: 同上</p></div>
+    <div class="figure reveal" data-delay="2"><p class="t-num">2023<sup>年8月〜</sup></p><p class="figure__what">伐採・整備開始</p><p class="figure__src">Sources: 同上（写真記録）</p></div>
+    <div class="figure reveal" data-delay="3"><p class="t-num">2026<sup>年〜</sup></p><p class="figure__what">植栽開始（計画）</p><p class="figure__src">Sources: 同上</p></div>
+  </div>
+  <div class="wrap" style="margin-top:2em"><p class="note-s4">※面積・本数・年次は計画値と実績の記録を含みます。確定した実績を示すものではありません。</p></div>
+</section>
+
+<!-- 2拠点：2列ずらし（Cuberto 型） -->
+<section class="section" aria-label="2拠点">
+  <div class="offset">
+    <a class="card reveal" href="#mitsue"><img src="assets/img/project-mitsue.jpg" alt="奈良県御杖村の植林地" loading="lazy"><div class="card__txt"><span class="t-label">01 — 奈良県御杖村</span><h3 class="t-h2">御杖村プロジェクト</h3><p class="muted">20ha ／ 20,000本（計画）</p></div></a>
+    <a class="card reveal" data-delay="1" href="#ureshino"><img src="assets/img/project-ureshino.jpg" alt="三重県嬉野の植林地" loading="lazy"><div class="card__txt"><span class="t-label">02 — 三重県嬉野</span><h3 class="t-h2">嬉野プロジェクト</h3><p class="muted">20ha ／ 20,000本（計画）</p></div></a>
+  </div>
+</section>
+
+<!-- 進捗の歩み：横一列（Rive / SHIFTBRAIN 型）。写真は実写（2023.08〜09 の伐採記録） -->
+<section class="section section--bg" id="mitsue" aria-labelledby="tl">
+  <div class="bgfill" aria-hidden="true"><img src="assets/img/tl/tl-0801-1.jpg" alt="" loading="lazy"></div>
+  <div class="head head--split">
+    <div><p class="t-label">Timeline</p><h2 id="tl" class="t-h2">進捗の歩み</h2></div>
+    <p class="muted">横にスクロール。写真は御杖村の実写記録（2023年8〜9月）。</p>
+  </div>
+  <div class="strip">
+    <div class="tile reveal"><img src="assets/img/tl/tl-0801-1.jpg" alt="2023年8月 皆伐開始直後" loading="lazy"><div class="tile__txt"><span class="tile__year">2023.08</span><p>皆伐開始（伐採直後）</p></div></div>
+    <div class="tile reveal" data-delay="1"><img src="assets/img/tl/tl-0901-1.jpg" alt="2023年9月 伐採作業" loading="lazy"><div class="tile__txt"><span class="tile__year">2023.09</span><p>伐採作業 進行〜本格化</p></div></div>
+    <div class="tile reveal" data-delay="2"><img src="assets/img/tl/tl-0920-1.jpg" alt="伐採中" loading="lazy"><div class="tile__txt"><span class="tile__year">2024</span><p>用地確定</p></div></div>
+    <div class="tile reveal" data-delay="3"><img src="assets/img/tl/tl-0920-3.jpg" alt="伐採最終段階" loading="lazy"><div class="tile__txt"><span class="tile__year">2025</span><p>既存木 伐採完了</p></div></div>
+    <div class="tile reveal"><img src="assets/img/tl/tl-0921-1.jpg" alt="地拵え" loading="lazy"><div class="tile__txt"><span class="tile__year">2026</span><p>地拵え（植栽に向けた地面整備）— 現在</p></div></div>
+    <div class="tile reveal" data-delay="1"><img src="assets/img/tl/tl-0921-2.jpg" alt="" loading="lazy"><div class="tile__txt"><span class="tile__year">2026〜</span><p>植栽開始（メリクロン統一苗・計画）</p></div></div>
+    <div class="tile reveal" data-delay="2"><img src="assets/img/tl/tl-0921-3.jpg" alt="" loading="lazy"><div class="tile__txt"><span class="tile__year">2031</span><p>初回収穫（5年成木サイクル完了・計画）</p></div></div>
+  </div>
+  <div class="wrap"><p class="note-s4">※進捗の年次はsouseikiri既存資料に基づく計画・実績の記録です。2031年の初回収穫は計画上の見込みであり、確定した事実ではありません。嬉野の個別年次は確認中で、御杖村と合算の記録に基づきます。</p></div>
+</section>
+
+<!-- 地図（Google Maps 埋め込み・APIキー不要・v2 で実機確認済み） -->
+<section class="section section--cream" id="ureshino" aria-labelledby="map">
+  <div class="head head--split">
+    <div><p class="t-label">Map</p><h2 id="map" class="t-h2">拠点の位置</h2></div>
+    <p class="muted">御杖村役場（奈良県宇陀郡御杖村）／ 三重県松阪市嬉野町（旧一志郡嬉野町）。</p>
+  </div>
+  <div class="grid grid--2">
+    <div class="reveal" style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow)"><iframe title="奈良県御杖村" loading="lazy" style="width:100%;height:100%;border:0;filter:saturate(.6) contrast(1.05)" src="https://www.google.com/maps?q=%E5%A5%88%E8%89%AF%E7%9C%8C%E5%AE%87%E9%99%80%E9%83%A1%E5%BE%A1%E6%9D%96%E6%9D%91&output=embed"></iframe></div>
+    <div class="reveal" data-delay="1" style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow)"><iframe title="三重県松阪市嬉野町" loading="lazy" style="width:100%;height:100%;border:0;filter:saturate(.6) contrast(1.05)" src="https://www.google.com/maps?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E6%9D%BE%E9%98%AA%E5%B8%82%E5%AC%89%E9%87%8E%E7%94%BA&output=embed"></iframe></div>
+  </div>
+</section>
+
+<!-- なぜこの2拠点なのか（確認できた事実だけ・憶測で埋めない） -->
+<section class="section section--bg" aria-labelledby="why">
+  <div class="bgfill" aria-hidden="true"><img src="assets/img/tl/tl-0901-3.jpg" alt="" loading="lazy"></div>
+  <div class="head"><p class="t-label">Why here</p><h2 id="why" class="t-h2">なぜこの2拠点なのか</h2></div>
+  <div class="wrap" style="display:grid;gap:1.2em;max-width:calc(var(--measure) + 2 * var(--gutter))">
+    <p class="t-lead reveal">奈良県御杖村・三重県嬉野は、荒廃地・遊休地の活用という観点から選定した拠点です。</p>
+    <p class="reveal" data-delay="1">詳細な選定理由と、自治体・地域との連携の記録は、確認が取れた事実から順に追記します。</p>
+    <p class="reveal" data-delay="2"><a class="btn" href="contact.html">山林をお持ちの方・自治体の方のお問い合わせ</a></p>
+  </div>
+</section>
 
 </main>
-
-<footer class="site-footer">
-  <div class="section-inner">
-    <div class="footer-grid">
-      <div>
-        <h4 style="opacity:1;font-size:1.6rem;color:var(--color-text-light);">SANSEI Paulownia Tomentosa</h4>
-        <p class="footer-brand-desc">
-          株式会社SANSEIパウロウニア・トメントサは、早生桐（パウロウニア・トメントサ）事業のみを行う、
-          株式会社SANSEIの兄弟会社です。
-        </p>
-      </div>
-      <div>
-        <h4>事業</h4>
-        <ul>
-          <li><a href="about.html">会社概要</a></li>
-          <li><a href="paulownia.html">早生桐について</a></li>
-          <li><a href="carbon-credit.html">カーボンクレジットの取組</a></li>
-          <li><a href="project.html">植林プロジェクト</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>関連</h4>
-        <ul>
-          <li><a href="news.html">最新ニュース</a></li>
-          <li><a href="contact.html">お問い合わせ</a></li>
-        </ul>
-      </div>
-      <div class="footer-cta">
-        <h4>お問い合わせ</h4>
-        <div class="footer-status-badge"><span class="dot"></span>NCCC共同検討中</div>
-        <p style="font-size:1.3rem;opacity:.75;margin-bottom:1.2rem;">事業に関するご質問はお気軽にどうぞ</p>
-        <a href="contact.html" class="btn btn-primary">お問い合わせ</a>
-      </div>
+<!-- ★フッター：07番の4カラム＋グラデ線＋状態バッジ。背景にも写真（裸の文字を作らない） -->
+<footer class="footer">
+  <div class="footer__bg" aria-hidden="true"><img src="assets/img/tl/tl-0920-1.jpg" alt="" loading="lazy"><!-- ★こころ：A07 フッター背景（夕方の植林地・低彩度） --></div>
+  <div class="footer__grid">
+    <div>
+      <p class="wm">SANSEI <em class="t-en">Paulownia Tomentosa</em><small>株式会社SANSEIパウロウニア・トメントサ</small></p>
+      <p class="footer__desc">早生桐（パウロウニア・トメントサ）事業のみを行う会社です。一本の樹種の可能性を、時間をかけて実証していきます。</p>
+      <span class="badge">NCCC 共同検討中 · 2026年9月現在</span>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 株式会社SANSEIパウロウニア・トメントサ</span>
-      <span>本サイトはドラフト版です</span>
+    <div>
+      <h4>事業</h4>
+      <ul>
+        <li><a href="paulownia.html">早生桐について</a></li>
+        <li><a href="carbon-credit.html">カーボンクレジットの取組</a></li>
+        <li><a href="project.html">植林プロジェクト</a></li>
+        <li><a href="sustainability.html">サステナビリティ</a></li>
+        <li><a href="shop.html">購入（準備中）</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>会社</h4>
+      <ul>
+        <li><a href="about.html">会社概要</a></li>
+        <li><a href="news.html">最新ニュース</a></li>
+        <li><a href="about.html#nccc">NCCCについて</a></li>
+        <li><a href="https://sansei-japan.com/" rel="noopener">株式会社SANSEI（兄弟会社）</a></li>
+        <li><a href="https://souseikiri.jp/" rel="noopener">早生桐プロジェクト（souseikiri.jp）</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>お問い合わせ</h4>
+      <p class="small muted">事業・早生桐・カーボンクレジットの取組に関するご質問は、1つの窓口で承ります。</p>
+      <p style="margin-top:1.2em"><a class="btn btn--leaf" href="contact.html">お問い合わせ</a></p>
     </div>
   </div>
+  <div class="footer__copy">
+    <span>© 2026 株式会社SANSEIパウロウニア・トメントサ</span>
+    <span>仮公開版（2026-09-10 19:38）· 映像・画像は差し替え予定</span>
+  </div>
 </footer>
-
-<script src="script.js"></script>
-<script src="souseikiri-assets/script.js"></script>
-<!-- 地図: Leaflet.js（APIキー不要のOpenStreetMapタイル。ピン・標準ズームコントロール・ホイールだけでズーム可能） -->
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script>
-window.addEventListener('load', function () {
-  document.querySelectorAll('.gmap-map').forEach(function (el) {
-    var lat = parseFloat(el.dataset.lat);
-    var lng = parseFloat(el.dataset.lng);
-    var label = el.dataset.label || '';
-    var map = L.map(el, { scrollWheelZoom: true }).setView([lat, lng], 12);
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      maxZoom: 19
-    }).addTo(map);
-    L.marker([lat, lng]).addTo(map).bindPopup(label).openPopup();
-    // CSS Gridコンテナ内で初期化するとコンテナサイズが0で確定され地図が表示されない既知の問題への対策。
-    // フォント読み込み等でレイアウトが遅れて確定するケースにも耐えるよう複数回invalidateSizeする。
-    setTimeout(function () { map.invalidateSize(); }, 100);
-    setTimeout(function () { map.invalidateSize(); }, 500);
-  });
-});
-</script>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
