@@ -1,6 +1,0 @@
-/* index.css ── トップ固有（02番「ページ単位CSS」＝WP移植時 page-index.php へ） */
-.page-index .hero{min-height:100svh}
-.page-index .hero__word{margin-left:-.04em}
-.page-index .stage .figures{gap:clamp(1.2rem,3vw,2.4rem)}
-.page-index .stage .t-num{font-size:clamp(2.6rem,5.5vw,5rem)}
-@media (max-width:700px){.page-index .hero__word{font-size:clamp(3.2rem,18vw,6rem)}}

@@ -1,5 +1,0 @@
-/* project.css ── 植林プロジェクト固有。★本文は v2（souseikiri 移植の完成品）そのまま＝assets/souseikiri/style.css が描く。
-   ★ここは base.css からの【漏れ】を戻すだけ（base.css の .hero と名前が同じため）。★見た目は変えない */
-.page-project .souseikiri-embed .hero{padding:0;overflow:visible;isolation:auto}
-.page-project .souseikiri-embed .hero::after{content:none}
-.page-project .souseikiri-embed .leaflet-popup-content-wrapper{border-radius:8px}

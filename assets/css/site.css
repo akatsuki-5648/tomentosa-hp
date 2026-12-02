@@ -1,0 +1,372 @@
+/* SANSEI PAULOWNIA TOMENTOSA ── 型（2026-12-02）
+   色＝当社の桐の花の写真から測った色（02_調べ\桐の花の色_20261202）
+   全部 .spt の中だけに効かせる（WordPress のトップでは Cocoon の本文の中に入るので、Cocoon の見出しの飾りに負けないように .spt.spt で初めの形に戻す）
+   区切りは線を使わない（地の色・余白・写真）。斜めの区切りも使わない */
+
+body.spt-body { margin: 0; background: #f4f2f6; }
+
+.spt {
+  --lilac: #bcacc5;
+  --lilac-mid: #86788b;
+  --plum: #5d4f5f;
+  --ink: #282129;
+  --mist: #f4f2f6;
+  --haze: #e4dee8;
+  --cream: #f2f0e6;
+  --leaf: #506d43;
+  --white: #ffffff;
+  --ff-ja: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", system-ui, sans-serif;
+  --ff-en: "Manrope", "Zen Kaku Gothic New", system-ui, sans-serif;
+  --ff-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --wrap: min(1240px, 100% - clamp(32px, 6vw, 96px));
+  --r: 18px;
+  --r-sm: 10px;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --head-h: 72px;
+  color: var(--ink);
+  background: var(--mist);
+  font-family: var(--ff-ja);
+  font-size: 16px;
+  line-height: 1.9;
+  letter-spacing: .03em;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+/* ── 初めの形に戻す ──
+   強さ＝ .spt.spt :where(…) ＝ (0,2,0)。Cocoon の .article h2 など (0,1,1) には勝ち、
+   下の部品（.spt .h-display など (0,2,0)）には「後に書いた方が勝つ」で負ける（2026-12-02：(0,2,1) で書いて部品まで消した） */
+.spt.spt *, .spt.spt *::before, .spt.spt *::after { box-sizing: border-box; }
+.spt.spt :where(h1, h2, h3, h4, p, ul, ol, li, figure, figcaption, dl, dt, dd, blockquote) {
+  margin: 0; padding: 0; border: 0; background: none; box-shadow: none; font-size: inherit;
+  font-weight: inherit; line-height: inherit; color: inherit; letter-spacing: inherit;
+}
+.spt.spt :where(h1, h2, h3, h4)::before, .spt.spt :where(h1, h2, h3, h4)::after { content: none; }
+.spt.spt :where(ul, ol) { list-style: none; }
+.spt.spt :where(img) { display: block; max-width: 100%; height: auto; border: 0; }
+.spt.spt :where(a) { color: inherit; text-decoration: none; }
+.spt.spt :where(button) { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.spt.spt :where(table) { border-collapse: collapse; width: 100%; }
+.spt.spt :where(th, td) { border: 0; padding: 0; background: none; text-align: left; font-weight: inherit; }
+
+.spt .wrap { width: var(--wrap); margin-inline: auto; }
+.spt .mono { font-family: var(--ff-mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.spt .tag { display: inline-flex; align-items: center; gap: .6em; font-family: var(--ff-mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--plum); }
+.spt .tag::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--lilac); box-shadow: 0 0 0 4px rgba(188, 172, 197, .35); }
+.spt .tag.on-dark { color: var(--lilac); }
+.spt .tag.on-dark::before { background: var(--lilac); box-shadow: 0 0 0 4px rgba(188, 172, 197, .18); }
+.spt .h-display { font-family: var(--ff-ja); font-weight: 700; font-size: clamp(36px, 5vw, 76px); line-height: 1.2; letter-spacing: .01em; }
+.spt .ib { display: inline-block; }
+.spt .h-sec { font-weight: 700; font-size: clamp(28px, 3.8vw, 52px); line-height: 1.3; letter-spacing: .02em; }
+.spt .h-card { font-weight: 700; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.45; }
+.spt .lead { font-size: clamp(16px, 1.25vw, 19px); line-height: 2; color: #3e3540; }
+.spt .en-sub { font-family: var(--ff-en); font-weight: 600; letter-spacing: .02em; color: var(--lilac-mid); }
+
+.spt .btn { display: inline-flex; align-items: center; gap: .7em; white-space: nowrap; padding: 15px 26px; border-radius: 999px; font-weight: 700; font-size: 15px; letter-spacing: .06em; transition: transform .5s var(--ease), background-color .3s, color .3s; }
+.spt .btn .arw { display: inline-block; transition: transform .5s var(--ease); }
+.spt .btn:hover .arw { transform: translateX(4px); }
+.spt .btn-solid { background: var(--plum); color: var(--white); }
+.spt .btn-solid:hover { background: var(--ink); }
+.spt .btn-soft { background: var(--white); color: var(--ink); box-shadow: 0 1px 0 rgba(40, 33, 41, .06), 0 10px 30px -12px rgba(93, 79, 95, .35); }
+.spt .btn-soft:hover { background: var(--haze); }
+.spt .btn-ghost-dark { background: rgba(255, 255, 255, .1); color: var(--cream); backdrop-filter: blur(6px); }
+.spt .btn-ghost-dark:hover { background: rgba(255, 255, 255, .2); }
+.spt .text-link { font-weight: 700; color: var(--plum); display: inline-flex; gap: .5em; align-items: center; }
+.spt .text-link:hover { color: var(--ink); }
+
+.spt .ph { position: relative; overflow: hidden; border-radius: var(--r); background: var(--haze); }
+.spt .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.6s var(--ease); }
+.spt .ph-cap { position: absolute; left: 14px; bottom: 12px; right: 14px; color: var(--white); font-size: 12px; line-height: 1.6; text-shadow: 0 1px 8px rgba(0, 0, 0, .45); }
+.spt .ph-tag { position: absolute; left: 14px; top: 14px; padding: 5px 10px; border-radius: 999px; background: rgba(255, 255, 255, .86); color: var(--ink); font-family: var(--ff-mono); font-size: 11px; letter-spacing: .14em; }
+
+/* ── 型の帯（GitHub で見る時だけ・本番では書き出しが外す） ── */
+.spt .kata-bar { position: relative; z-index: 60; background: var(--ink); color: var(--cream); font-size: 12.5px; line-height: 1.6; padding: 8px 0; }
+.spt .kata-bar .wrap { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+.spt .kata-bar b { font-family: var(--ff-mono); letter-spacing: .14em; color: var(--lilac); font-weight: 500; }
+.spt .kata-memo { margin-top: 14px; padding: 12px 16px; border-radius: var(--r-sm); background: rgba(188, 172, 197, .22); color: var(--plum); font-size: 13px; line-height: 1.75; outline: 1px dashed rgba(93, 79, 95, .45); outline-offset: -1px; }
+.spt .kata-memo::before { content: "型メモ　"; font-family: var(--ff-mono); font-size: 11px; letter-spacing: .14em; color: var(--lilac-mid); }
+
+/* ── ヘッダー ── */
+.spt .site-head { position: sticky; top: 0; z-index: 50; transition: background-color .4s, box-shadow .4s; background: rgba(244, 242, 246, .82); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.spt .site-head.is-scrolled { box-shadow: 0 10px 30px -18px rgba(40, 33, 41, .35); }
+.spt .site-head .wrap { height: var(--head-h); display: flex; align-items: center; gap: 28px; }
+.spt .brand { display: flex; flex-direction: column; line-height: 1.15; gap: 3px; flex: none; }
+.spt .brand .b-en { font-family: var(--ff-en); font-weight: 800; font-size: 15px; letter-spacing: .16em; color: var(--ink); }
+.spt .brand .b-en span { color: var(--lilac-mid); }
+.spt .brand .b-ja { font-size: 10.5px; letter-spacing: .12em; color: var(--lilac-mid); }
+.spt .gnav { margin-left: auto; display: flex; align-items: center; gap: 4px; }
+.spt .gnav a { padding: 8px 12px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: .06em; white-space: nowrap; transition: background-color .3s; }
+.spt .gnav a:hover, .spt .gnav a[aria-current="page"] { background: var(--haze); }
+.spt .gnav .sub { font-size: 12.5px; color: var(--lilac-mid); }
+.spt .head-cta { padding: 11px 20px; font-size: 14px; }
+.spt .menu-btn { display: none; flex: none; margin-left: auto; width: 46px; height: 46px; border-radius: 50%; background: var(--white); position: relative; }
+.spt .menu-btn span { position: absolute; left: 14px; right: 14px; height: 2px; background: var(--ink); border-radius: 2px; transition: transform .4s var(--ease), opacity .3s; }
+.spt .menu-btn span:nth-child(1) { top: 17px; }
+.spt .menu-btn span:nth-child(2) { top: 23px; }
+.spt .menu-btn span:nth-child(3) { top: 29px; }
+.spt.menu-open .menu-btn span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.spt.menu-open .menu-btn span:nth-child(2) { opacity: 0; }
+.spt.menu-open .menu-btn span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+.spt .menu-panel { position: fixed; inset: 0; z-index: 45; background: var(--ink); color: var(--cream); padding: calc(var(--head-h) + 28px) 28px 40px; display: flex; flex-direction: column; gap: 6px; opacity: 0; visibility: hidden; transition: opacity .4s, visibility .4s; overflow-y: auto; }
+.spt.menu-open .menu-panel { opacity: 1; visibility: visible; }
+.spt .menu-panel a { display: flex; align-items: baseline; gap: 14px; padding: 12px 0; font-size: 22px; font-weight: 700; }
+.spt .menu-panel a .mono { color: var(--lilac); font-size: 11px; }
+.spt .menu-panel .menu-small a { font-size: 15px; font-weight: 500; padding: 8px 0; }
+.spt.menu-open .site-head { background: var(--ink); }
+.spt.menu-open .brand .b-en, .spt.menu-open .brand .b-ja { color: var(--cream); }
+@media (max-width: 1180px) {
+  .spt .gnav, .spt .head-cta { display: none; }
+  .spt .menu-btn { display: block; }
+}
+
+/* ── トップ：最初の面 ── */
+.spt .hero { padding: clamp(28px, 5vw, 64px) 0 clamp(56px, 7vw, 96px); background: radial-gradient(1200px 600px at 85% -10%, rgba(188, 172, 197, .55), transparent 60%), radial-gradient(800px 500px at -10% 110%, rgba(188, 172, 197, .35), transparent 60%); }
+.spt .hero .wrap { display: grid; grid-template-columns: 1.02fr 1fr; gap: clamp(28px, 4vw, 64px); align-items: center; }
+.spt .hero-copy .tag { margin-bottom: 26px; }
+.spt .hero-copy .lead { margin-top: 26px; max-width: 34em; }
+.spt .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 34px; }
+.spt .chips { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 34px; }
+.spt .chip { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: var(--r-sm); background: rgba(255, 255, 255, .72); }
+.spt .chip b { font-family: var(--ff-mono); font-weight: 500; font-size: 20px; letter-spacing: .02em; color: var(--ink); }
+.spt .chip span { font-size: 12px; color: var(--lilac-mid); letter-spacing: .06em; }
+.spt .bento { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: 1fr 1fr; gap: 14px; height: min(78vh, 720px); min-height: 520px; }
+.spt .bento .b1 { grid-row: 1 / 3; }
+.spt .bento .ph:hover img { transform: scale(1.04); }
+
+/* ── トップ：芽から木になるまで ── */
+.spt .flow { padding: clamp(72px, 9vw, 140px) 0; background: var(--white); }
+.spt .sec-head { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end; margin-bottom: clamp(32px, 4vw, 56px); }
+.spt .sec-head .tag { margin-bottom: 16px; }
+.spt .sec-head p { max-width: 30em; margin-top: 16px; color: #4b414d; }
+.spt .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; counter-reset: st; }
+.spt .step { display: flex; flex-direction: column; gap: 14px; }
+.spt .step .ph { aspect-ratio: 3 / 4; }
+.spt .step:nth-child(even) { margin-top: 48px; }
+.spt .step .mono { color: var(--lilac-mid); }
+.spt .step h3 { font-weight: 700; font-size: 19px; line-height: 1.5; }
+.spt .step p { font-size: 14px; line-height: 1.85; color: #4b414d; }
+@media (max-width: 1000px) {
+  .spt .steps { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: min(72vw, 300px); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; scrollbar-width: thin; }
+  .spt .step { scroll-snap-align: start; }
+  .spt .step:nth-child(even) { margin-top: 0; }
+}
+
+/* ── トップ：数字の帯 ── */
+.spt .figures { position: relative; padding: clamp(72px, 9vw, 130px) 0; background: var(--ink); color: var(--cream); overflow: hidden; }
+.spt .figures::before { content: ""; position: absolute; inset: 0; background: radial-gradient(900px 500px at 100% 0%, rgba(188, 172, 197, .22), transparent 60%), radial-gradient(700px 400px at 0% 100%, rgba(80, 109, 67, .18), transparent 60%); }
+.spt .figures .wrap { position: relative; }
+.spt .figures .h-sec { margin-top: 16px; max-width: 16em; }
+.spt .fig-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: clamp(36px, 5vw, 64px); }
+.spt .fig { padding: 26px 24px 24px; border-radius: var(--r); background: rgba(255, 255, 255, .06); }
+.spt .fig b { display: block; font-family: var(--ff-mono); font-weight: 400; font-size: clamp(38px, 4.4vw, 64px); line-height: 1.1; letter-spacing: -.02em; color: var(--white); }
+.spt .fig b small { font-size: .42em; letter-spacing: .02em; margin-left: .15em; color: var(--lilac); }
+.spt .fig span { display: block; margin-top: 12px; font-size: 13.5px; line-height: 1.7; color: rgba(242, 240, 230, .78); }
+.spt .fig-note { margin-top: 22px; font-size: 12px; color: rgba(242, 240, 230, .55); }
+
+/* ── トップ：植林（全面の写真） ── */
+.spt .feature { position: relative; min-height: min(92vh, 860px); display: flex; align-items: flex-end; color: var(--white); overflow: hidden; }
+.spt .feature > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.spt .feature::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40, 33, 41, 0) 22%, rgba(40, 33, 41, .55) 55%, rgba(40, 33, 41, .9) 100%); }
+.spt .feature .tag, .spt .feature .h-sec, .spt .feature p { text-shadow: 0 1px 14px rgba(0, 0, 0, .35); }
+.spt .feature .wrap { position: relative; z-index: 2; padding: 0 0 clamp(40px, 6vw, 80px); display: grid; grid-template-columns: 1.1fr .9fr; gap: 32px; align-items: end; }
+.spt .feature .h-sec { margin-top: 16px; }
+.spt .feature p { color: rgba(255, 255, 255, .86); margin-top: 16px; max-width: 30em; }
+.spt .feature .side { justify-self: end; display: flex; flex-direction: column; gap: 10px; align-items: flex-end; }
+.spt .feature .cap { font-size: 12px; color: rgba(255, 255, 255, .7); }
+
+/* ── トップ：環境と早生桐 ── */
+.spt .env { padding: clamp(72px, 9vw, 140px) 0; background: var(--mist); }
+.spt .env-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.spt .env-card { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: var(--r); overflow: hidden; color: var(--white); }
+.spt .env-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.6s var(--ease); }
+.spt .env-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40, 33, 41, .05) 30%, rgba(40, 33, 41, .78)); }
+.spt .env-card .in { position: absolute; left: 22px; right: 22px; bottom: 22px; z-index: 2; }
+.spt .env-card .mono { color: var(--lilac); }
+.spt .env-card h3 { margin-top: 10px; }
+.spt .env-card:hover img { transform: scale(1.05); }
+.spt .about { padding: clamp(72px, 9vw, 140px) 0; background: var(--haze); }
+.spt .about .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
+.spt .about .ph { aspect-ratio: 4 / 5; }
+.spt .toc { margin-top: 30px; display: flex; flex-direction: column; gap: 8px; }
+.spt .toc a { display: grid; grid-template-columns: 64px 1fr auto; gap: 14px; align-items: center; padding: 18px 20px; border-radius: var(--r-sm); background: rgba(255, 255, 255, .6); transition: background-color .3s, transform .5s var(--ease); }
+.spt .toc a:hover { background: var(--white); transform: translateX(4px); }
+.spt .toc .mono { color: var(--lilac-mid); }
+.spt .toc b { font-weight: 700; font-size: 17px; }
+
+/* ── トップ：苗と山林の扉 ── */
+.spt .doors { padding: clamp(72px, 9vw, 140px) 0; background: var(--white); }
+.spt .door-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.spt .door { position: relative; display: flex; align-items: flex-end; min-height: min(70vh, 620px); border-radius: var(--r); overflow: hidden; color: var(--white); }
+.spt .door img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.8s var(--ease); }
+.spt .door::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(40, 33, 41, .88), rgba(40, 33, 41, .08) 62%); }
+.spt .door .in { position: relative; z-index: 2; padding: clamp(24px, 3vw, 44px); }
+.spt .door .mono { color: var(--lilac); }
+.spt .door h3 { font-weight: 700; font-size: clamp(28px, 3.2vw, 46px); line-height: 1.3; margin: 10px 0 12px; }
+.spt .door p { color: rgba(255, 255, 255, .82); }
+.spt .door .go { display: inline-flex; gap: .6em; margin-top: 18px; font-weight: 700; color: var(--cream); }
+.spt .door:hover img { transform: scale(1.05); }
+
+/* ── トップ：お知らせ ── */
+.spt .news { padding: clamp(72px, 9vw, 130px) 0; background: var(--mist); }
+.spt .news .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(28px, 5vw, 80px); }
+.spt .news-list { display: flex; flex-direction: column; gap: 8px; }
+.spt .news-list a { display: grid; grid-template-columns: 120px 1fr auto; gap: 18px; align-items: center; padding: 18px 22px; border-radius: var(--r-sm); background: var(--white); transition: transform .5s var(--ease), box-shadow .4s; }
+.spt .news-list a:hover { transform: translateX(4px); box-shadow: 0 14px 34px -20px rgba(93, 79, 95, .5); }
+.spt .news-list time { font-family: var(--ff-mono); font-size: 13px; color: var(--lilac-mid); letter-spacing: .06em; }
+.spt .news-list b { font-weight: 500; }
+
+/* ── フッター ── */
+.spt .site-foot { background: var(--ink); color: var(--cream); padding: clamp(64px, 8vw, 110px) 0 36px; }
+.spt .foot-top { display: grid; grid-template-columns: 1.2fr repeat(3, .8fr); gap: 32px; }
+.spt .foot-brand .b-en { font-family: var(--ff-en); font-weight: 800; letter-spacing: .16em; font-size: 18px; }
+.spt .foot-brand .b-en span { color: var(--lilac); }
+.spt .foot-brand p { margin-top: 10px; font-size: 13px; color: rgba(242, 240, 230, .7); }
+.spt .foot-col h4 { font-family: var(--ff-mono); font-size: 11px; letter-spacing: .16em; color: var(--lilac); margin-bottom: 14px; }
+.spt .foot-col li { margin: 4px 0; }
+.spt .foot-col a { font-size: 14px; color: rgba(242, 240, 230, .88); }
+.spt .foot-col a:hover { color: var(--white); }
+.spt .foot-bottom { margin-top: clamp(48px, 6vw, 80px); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 12px; color: rgba(242, 240, 230, .5); }
+
+/* ── 下の頁：頭 ── */
+.spt .p-hero { padding: clamp(40px, 6vw, 90px) 0 clamp(48px, 6vw, 90px); background: radial-gradient(900px 500px at 100% 0%, rgba(188, 172, 197, .5), transparent 60%); }
+.spt .p-hero .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
+.spt .p-hero .ph { aspect-ratio: 4 / 5; max-height: 640px; }
+.spt .p-hero .h-display { font-size: clamp(36px, 5vw, 72px); margin-top: 18px; }
+.spt .p-hero .lead { margin-top: 22px; }
+.spt .crumb { font-family: var(--ff-mono); font-size: 11px; letter-spacing: .14em; color: var(--lilac-mid); }
+.spt .crumb a:hover { color: var(--ink); }
+.spt .p-hero-dark { position: relative; min-height: min(84vh, 780px); display: flex; align-items: flex-end; color: var(--white); overflow: hidden; background: var(--ink); }
+.spt .p-hero-dark > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .72; }
+.spt .p-hero-dark::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40, 33, 41, .1) 20%, rgba(40, 33, 41, .85)); }
+.spt .p-hero-dark .wrap { position: relative; z-index: 2; padding-bottom: clamp(40px, 6vw, 84px); }
+.spt .p-hero-dark .crumb { color: var(--lilac); }
+.spt .p-hero-dark .h-display { margin-top: 18px; max-width: 14em; }
+.spt .p-hero-dark .lead { color: rgba(255, 255, 255, .86); margin-top: 20px; max-width: 34em; }
+
+/* ── ラボと育苗：頭（暗い地に写真3枚・元の写真が 768px なので全幅に伸ばさない） ── */
+.spt .lab-hero { padding: clamp(48px, 6vw, 96px) 0; background: radial-gradient(900px 520px at 90% 10%, rgba(188, 172, 197, .25), transparent 60%), var(--ink); color: var(--cream); }
+.spt .lab-hero .wrap { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
+.spt .lab-hero .crumb { color: var(--lilac); }
+.spt .lab-hero .h-display { margin-top: 18px; color: var(--white); }
+.spt .lab-hero .lead { margin-top: 22px; color: rgba(242, 240, 230, .82); }
+.spt .lab-index { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 30px; }
+.spt .lab-index a { display: flex; gap: 12px; align-items: baseline; padding: 14px 16px; border-radius: var(--r-sm); background: rgba(255, 255, 255, .07); font-weight: 700; transition: background-color .3s; }
+.spt .lab-index a:hover { background: rgba(255, 255, 255, .14); }
+.spt .lab-index .mono { color: var(--lilac); }
+.spt .lab-hero .kata-memo { background: rgba(188, 172, 197, .14); color: var(--lilac); }
+.spt .lab-tiles { display: grid; grid-template-columns: 1.15fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; height: min(74vh, 660px); min-height: 480px; }
+.spt .lab-tiles .t1 { grid-row: 1 / 3; }
+
+/* ── ラボと育苗：施設 ── */
+.spt .fac { padding: clamp(64px, 8vw, 120px) 0; }
+.spt .fac:nth-of-type(odd) { background: var(--white); }
+.spt .fac:nth-of-type(even) { background: var(--mist); }
+.spt .fac .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
+.spt .fac.rev .media { order: 2; }
+.spt .fac .stage { aspect-ratio: 4 / 5; max-height: 720px; }
+.spt .thumbs { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.spt .thumbs button { width: 62px; height: 62px; border-radius: 10px; overflow: hidden; opacity: .55; transition: opacity .3s, transform .4s var(--ease); outline-offset: 2px; }
+.spt .thumbs button img { width: 100%; height: 100%; object-fit: cover; }
+.spt .thumbs button:hover { opacity: .9; }
+.spt .thumbs button[aria-pressed="true"] { opacity: 1; box-shadow: 0 0 0 2px var(--plum); }
+.spt .fac .num { font-family: var(--ff-mono); font-size: clamp(54px, 7vw, 110px); line-height: 1; color: var(--lilac); letter-spacing: -.03em; }
+.spt .fac h2 { margin-top: 12px; }
+.spt .fac .en-sub { display: block; margin-top: 6px; }
+.spt .fac .body { margin-top: 24px; display: flex; flex-direction: column; gap: 14px; color: #3e3540; }
+.spt .products { padding: clamp(64px, 8vw, 120px) 0; background: var(--haze); }
+.spt .prod-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: clamp(32px, 4vw, 52px); }
+.spt .prod-grid figure .ph { aspect-ratio: 3 / 4; }
+.spt .prod-grid figcaption { margin-top: 10px; font-size: 13px; color: #4b414d; line-height: 1.6; }
+.spt .prod-text { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 18px; color: #3e3540; }
+@media (max-width: 900px) { .spt .prod-grid { grid-template-columns: repeat(2, 1fr); } .spt .prod-text { grid-template-columns: 1fr; } }
+
+/* ── 早生桐について・環境への貢献：章の目次 ── */
+.spt .chapters { padding: clamp(56px, 7vw, 110px) 0 clamp(72px, 9vw, 140px); background: var(--white); }
+.spt .ch-list { display: flex; flex-direction: column; gap: 14px; }
+.spt .ch { display: grid; grid-template-columns: 220px 1fr; gap: clamp(20px, 3vw, 44px); padding: 18px; border-radius: var(--r); background: var(--mist); transition: background-color .4s; }
+.spt .ch:hover { background: var(--haze); }
+.spt .ch .ph { aspect-ratio: 4 / 3; }
+.spt .ch .meta { display: flex; flex-direction: column; justify-content: center; padding: 6px 8px 6px 0; }
+.spt .ch .mono { color: var(--lilac-mid); }
+.spt .ch h3 { margin-top: 8px; }
+.spt .ch .subs { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+.spt .ch .subs li { padding: 6px 12px; border-radius: 999px; background: var(--white); font-size: 13px; }
+.spt .ch .subs li .mono { margin-right: .5em; font-size: 10.5px; }
+.spt .env-hero { position: relative; color: var(--white); background: var(--ink); overflow: hidden; }
+.spt .env-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .6; }
+.spt .env-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(40, 33, 41, .9), rgba(40, 33, 41, .25)); }
+.spt .env-hero .wrap { position: relative; z-index: 2; padding: clamp(80px, 12vw, 180px) 0; }
+.spt .env-hero .crumb { color: var(--lilac); }
+.spt .env-hero .h-display { margin-top: 18px; max-width: 12em; }
+.spt .env-hero .lead { color: rgba(255, 255, 255, .86); margin-top: 20px; max-width: 32em; }
+.spt .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: -60px; position: relative; z-index: 3; }
+.spt .three .card { padding: 26px; border-radius: var(--r); background: var(--white); box-shadow: 0 24px 50px -30px rgba(40, 33, 41, .45); }
+.spt .three .card .mono { color: var(--leaf); }
+.spt .three .card h3 { margin-top: 10px; font-size: 19px; font-weight: 700; }
+
+/* ── 会社概要・お問い合わせ ── */
+.spt .company { padding: clamp(56px, 7vw, 110px) 0 clamp(72px, 9vw, 140px); background: var(--white); }
+.spt .company .wrap { display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(28px, 5vw, 80px); align-items: start; }
+.spt .c-table { width: 100%; }
+.spt .c-table tr { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 18px 20px; border-radius: var(--r-sm); }
+.spt .c-table tr:nth-child(odd) { background: var(--mist); }
+.spt .c-table th { font-weight: 700; font-size: 14px; color: var(--plum); }
+.spt .pending { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--haze); color: var(--plum); font-size: 12.5px; }
+.spt .company .ph { aspect-ratio: 3 / 4; position: sticky; top: calc(var(--head-h) + 24px); }
+.spt .contact { padding: clamp(56px, 7vw, 110px) 0 clamp(72px, 9vw, 140px); background: var(--white); }
+.spt .contact .wrap { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(28px, 5vw, 80px); align-items: start; }
+.spt .contact .ph { aspect-ratio: 4 / 5; }
+.spt .form { display: grid; gap: 18px; padding: clamp(22px, 3vw, 40px); border-radius: var(--r); background: var(--mist); }
+.spt .form label { display: grid; gap: 8px; font-size: 14px; font-weight: 700; }
+.spt .form label small { font-weight: 400; color: var(--lilac-mid); margin-left: .5em; }
+.spt .form input, .spt .form select, .spt .form textarea { font: inherit; font-weight: 400; color: var(--ink); padding: 14px 16px; border-radius: 12px; border: 0; background: var(--white); box-shadow: inset 0 0 0 1px rgba(93, 79, 95, .18); width: 100%; }
+.spt .form input:focus, .spt .form select:focus, .spt .form textarea:focus { outline: 2px solid var(--plum); outline-offset: 1px; }
+.spt .form textarea { min-height: 180px; resize: vertical; }
+.spt .form .chips-in { display: flex; flex-wrap: wrap; gap: 8px; }
+.spt .form .chips-in label { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--white); font-weight: 500; cursor: pointer; }
+.spt .form .chips-in input { width: auto; box-shadow: none; padding: 0; accent-color: var(--plum); }
+.spt .form button[disabled] { opacity: .55; cursor: not-allowed; }
+
+/* ── 動き（出る時） ── */
+.spt .rv { opacity: 0; transform: translateY(22px); transition: opacity 1s var(--ease), transform 1.2s var(--ease); }
+.spt .rv.is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .spt .rv { opacity: 1; transform: none; transition: none; }
+  .spt * { transition-duration: .01ms !important; }
+}
+
+/* ── 狭い画面 ── */
+@media (max-width: 1000px) {
+  .spt .hero .wrap, .spt .about .wrap, .spt .news .wrap, .spt .p-hero .wrap, .spt .fac .wrap, .spt .company .wrap, .spt .contact .wrap, .spt .feature .wrap, .spt .lab-hero .wrap { grid-template-columns: 1fr; }
+  .spt .lab-tiles { height: auto; min-height: 0; grid-template-rows: none; }
+  .spt .lab-tiles .t1 { grid-row: auto; grid-column: 1 / 3; aspect-ratio: 4 / 5; }
+  .spt .lab-tiles .t2, .spt .lab-tiles .t3 { aspect-ratio: 1 / 1; }
+  .spt .fac.rev .media { order: 0; }
+  .spt .bento { height: auto; min-height: 0; grid-template-rows: none; grid-template-columns: 1fr 1fr; }
+  .spt .bento .b1 { grid-row: auto; grid-column: 1 / 3; aspect-ratio: 4 / 5; }
+  .spt .bento .b2, .spt .bento .b3 { aspect-ratio: 1 / 1; }
+  .spt .fig-grid { grid-template-columns: 1fr 1fr; }
+  .spt .env-grid, .spt .three { grid-template-columns: 1fr; }
+  .spt .three { margin-top: 24px; }
+  .spt .door-grid { grid-template-columns: 1fr; }
+  .spt .feature .side { justify-self: start; align-items: flex-start; }
+  .spt .foot-top { grid-template-columns: 1fr 1fr; }
+  .spt .sec-head { grid-template-columns: 1fr; }
+  .spt .company .ph { position: relative; top: 0; }
+}
+@media (max-width: 640px) {
+  .spt { font-size: 15px; }
+  .spt .site-head .wrap { gap: 12px; }
+  .spt .brand { min-width: 0; }
+  .spt .brand .b-en { font-size: 12.5px; letter-spacing: .1em; }
+  .spt .brand .b-ja { font-size: 9.5px; letter-spacing: .06em; }
+  .spt .kata-bar { font-size: 11px; }
+  .spt .ch { grid-template-columns: 1fr; }
+  .spt .news-list a { grid-template-columns: 1fr; gap: 4px; }
+  .spt .c-table tr { grid-template-columns: 1fr; gap: 4px; }
+  .spt .foot-top { grid-template-columns: 1fr; }
+  .spt .env-card { aspect-ratio: 4 / 4.4; }
+  .spt .toc a { grid-template-columns: 48px 1fr; }
+  .spt .toc a .arw { display: none; }
+}
