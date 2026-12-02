@@ -142,12 +142,12 @@ html { scroll-padding-top: 110px; }
 .spt .mega-h { margin-top: 8px; font-weight: 700; font-size: 24px; line-height: 1.4; }
 .spt .mega-d { margin-top: 12px; font-size: 14.5px; line-height: 1.9; color: #4b414d; }
 .spt .mega-txt .text-link { margin-top: 16px; font-size: 14.5px; }
-.spt .mega-links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.spt .mega-links a { display: flex; align-items: baseline; gap: 12px; padding: 14px 16px; border-radius: 12px; background: var(--mist); font-weight: 500; font-size: 14.5px; line-height: 1.55; transition: background-color .3s, transform .5s var(--ease); }
-.spt .mega-links a:hover { background: var(--haze); transform: translateX(3px); }
-.spt .mega-links .mono { flex: none; color: var(--lilac-mid); font-size: 11px; }
-.spt .mega-links li, .spt .mega-cards li, .spt .mega-news li { opacity: 0; transform: translateY(10px); transition: opacity .5s var(--ease), transform .6s var(--ease); transition-delay: calc(var(--i, 0) * 45ms + 120ms); }
-.spt .gn.is-open .mega-links li, .spt .gn.is-open .mega-cards li, .spt .gn.is-open .mega-news li { opacity: 1; transform: none; }
+/* 2026-12-02 W5：頁の中の章へ飛ぶリンクの一覧は外した（Hikârư「あっち飛ばしこっち飛ばしはあんまりよくないね」）。頁のパネルは写真・名前・説明・頁への1本 */
+.spt .mega-in--one { grid-template-columns: 280px minmax(0, 40em); }
+.spt .mega-in--one .mega-txt { align-self: center; }
+.spt .mega-go { margin-top: 20px; padding: 12px 22px; font-size: 14px; }
+.spt .mega-cards li, .spt .mega-news li { opacity: 0; transform: translateY(10px); transition: opacity .5s var(--ease), transform .6s var(--ease); transition-delay: calc(var(--i, 0) * 45ms + 120ms); }
+.spt .gn.is-open .mega-cards li, .spt .gn.is-open .mega-news li { opacity: 1; transform: none; }
 .spt .mega-in--cards { grid-template-columns: minmax(0, .8fr) minmax(0, 2fr); }
 .spt .mega-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .spt .mega-card { display: grid; grid-template-columns: 150px 1fr; gap: 16px; align-items: center; padding: 10px; border-radius: var(--r); background: var(--mist); transition: background-color .3s; }
@@ -156,9 +156,6 @@ html { scroll-padding-top: 110px; }
 .spt .mega-card .mono { color: var(--lilac-mid); font-size: 10.5px; }
 .spt .mega-card b { display: block; margin-top: 2px; font-size: 17px; }
 .spt .mega-card small { display: block; margin-top: 4px; font-size: 13px; line-height: 1.7; color: #4b414d; }
-.spt .mega-sub { grid-column: 2; display: flex; gap: 8px; margin-top: -4px; }
-.spt .mega-sub a { padding: 8px 14px; border-radius: 999px; background: var(--mist); font-size: 13.5px; font-weight: 500; }
-.spt .mega-sub a:hover { background: var(--haze); }
 .spt .mega-news { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .spt .mega-veil { position: fixed; inset: 0; z-index: 44; background: rgba(40, 33, 41, .26); opacity: 0; visibility: hidden; transition: opacity .4s, visibility 0s linear .4s; }
 .spt.mega-on .mega-veil { opacity: 1; visibility: visible; transition: opacity .4s, visibility 0s; }
@@ -194,8 +191,9 @@ html { scroll-padding-top: 110px; }
 .spt .menu-panel .dr-cta { margin-top: 18px; align-self: flex-start; }
 .spt.menu-open .site-head { background: var(--ink); }
 .spt.menu-open .brand .b-en, .spt.menu-open .brand .b-ja { color: var(--cream); }
-/* 1行に収める（2026-12-02 実測：1260px で「お問い合わせ」が約 80px はみ出した → 1400px 以下は余白・字間・ロゴの字を詰める） */
-@media (max-width: 1400px) {
+/* 1行に収める（2026-12-02 実測：1260px で「お問い合わせ」が約 80px はみ出した → 余白・字間・ロゴの字を詰める。
+   W5 で Q&A を上の並びに戻して7項目にしたら 1401px 以上でも 22px はみ出した → どの幅でもこの詰めた値にする） */
+@media (min-width: 1px) {
   .spt .site-head > .wrap { gap: 14px; }
   .spt .brand .b-en { font-size: 13.5px; letter-spacing: .12em; }
   .spt .brand .b-ja { font-size: 9.5px; letter-spacing: .08em; }
@@ -264,7 +262,7 @@ html { scroll-padding-top: 110px; }
 .spt .feature .side { justify-self: end; display: flex; flex-direction: column; gap: 10px; align-items: flex-end; }
 .spt .feature .cap { font-size: 12px; color: rgba(255, 255, 255, .7); }
 
-/* ── トップ：環境と早生桐 ── */
+/* ── トップ：環境と京都皇帝早生桐 ── */
 .spt .env { padding: clamp(72px, 9vw, 140px) 0; background: var(--mist); }
 .spt .env-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .spt .env-card { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: var(--r); overflow: hidden; color: var(--white); }
@@ -427,7 +425,7 @@ body.page-id-1674 .spt .wrap { width: var(--wrap) !important; margin-inline: aut
 .spt .prod-text { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 18px; color: #3e3540; }
 @media (max-width: 900px) { .spt .prod-grid { grid-template-columns: repeat(2, 1fr); } .spt .prod-text { grid-template-columns: 1fr; } }
 
-/* ── 早生桐について・環境への貢献：章の目次 ── */
+/* ── 京都皇帝早生桐・環境への貢献の頁：章の目次 ── */
 .spt .chapters { padding: clamp(56px, 7vw, 110px) 0 clamp(72px, 9vw, 140px); background: var(--white); }
 .spt .ch-list { display: flex; flex-direction: column; gap: 14px; }
 .spt .ch { display: grid; grid-template-columns: 220px 1fr; gap: clamp(20px, 3vw, 44px); padding: 18px; border-radius: var(--r); background: var(--mist); transition: background-color .4s; }
