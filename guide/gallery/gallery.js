@@ -168,7 +168,7 @@
 
   function render() {
     document.documentElement.lang = lang;
-    document.title = t(UI.eyebrow) + "｜" + t(UI.title) + "｜" + (lang === "ja" ? "株式会社SANSEI" : "SANSEI");
+    document.title = t(UI.eyebrow) + "｜" + t(UI.title) + "｜" + (lang === "ja" ? "株式会社SANSEIパウロウニア・トメントサ" : "SANSEI PAULOWNIA TOMENTOSA");
     document.getElementById("kkg-back").textContent = t(UI.back);
     document.getElementById("kkg-eyebrow").textContent = t(UI.eyebrow);
     document.getElementById("kkg-title").textContent = t(UI.title);

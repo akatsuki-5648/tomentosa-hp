@@ -171,7 +171,7 @@
     lang = l;
     try { localStorage.setItem("kkqa-lang", l); } catch (e) {}
     document.documentElement.lang = l;
-    document.title = t(UI.title) + " Q&A | SANSEI";
+    document.title = t(UI.eyebrow) + "｜" + t(UI.title) + "｜" + (lang === "ja" ? "株式会社SANSEIパウロウニア・トメントサ" : "SANSEI PAULOWNIA TOMENTOSA");
     ["eyebrow", "title", "lead", "foot", "tel"].forEach(function (k) { $(k).textContent = t(UI[k]); });
     $("ver").textContent = t(UI.ver) + window.KK_VERSION;
     slideAlts();
