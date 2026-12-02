@@ -3,7 +3,8 @@
    全部 .spt の中だけに効かせる（WordPress のトップでは Cocoon の本文の中に入るので、Cocoon の見出しの飾りに負けないように .spt.spt で初めの形に戻す）
    区切りは線を使わない（地の色・余白・写真）。斜めの区切りも使わない */
 
-body.spt-body { margin: 0; background: #f4f2f6; }
+body.spt-body { margin: 0; background: #f4f2f6; overflow-x: clip; }
+/* overflow-x は clip（hidden だとヘッダーの sticky が効かない。そのまま移した植林プロジェクトの CSS が body を hidden にしている・2026-12-02） */
 
 .spt {
   --lilac: #bcacc5;
@@ -215,6 +216,16 @@ body.spt-body { margin: 0; background: #f4f2f6; }
 .spt .news-list a:hover { transform: translateX(4px); box-shadow: 0 14px 34px -20px rgba(93, 79, 95, .5); }
 .spt .news-list time { font-family: var(--ff-mono); font-size: 13px; color: var(--lilac-mid); letter-spacing: .06em; }
 .spt .news-list b { font-weight: 500; }
+
+/* ── お知らせの一覧の頁（型だけ） ── */
+.spt .news-page { padding: clamp(40px, 6vw, 90px) 0 clamp(72px, 9vw, 140px); background: var(--mist); }
+
+/* ── そのまま移した頁（植林プロジェクト）に、このサイトのヘッダーとフッターだけを付ける時 ──
+   ヘッダーを包む .spt を display:contents にして、ヘッダーの sticky が頁の全体で効くようにする */
+.spt.spt-chrome { display: contents; }
+/* 植林プロジェクトはジャパンの子テーマの CSS も読む。その中の `.page-id-1674 .wrap { width:100% !important }`（本文の箱のための決まり）が
+   このサイトのヘッダーとフッターの .wrap にも効くので、ここでだけ戻す（2026-12-02） */
+body.page-id-1674 .spt .wrap { width: var(--wrap) !important; margin-inline: auto; }
 
 /* ── フッター ── */
 .spt .site-foot { background: var(--ink); color: var(--cream); padding: clamp(64px, 8vw, 110px) 0 36px; }
