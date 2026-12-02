@@ -425,18 +425,43 @@ body.page-id-1674 .spt .wrap { width: var(--wrap) !important; margin-inline: aut
 .spt .prod-text { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 18px; color: #3e3540; }
 @media (max-width: 900px) { .spt .prod-grid { grid-template-columns: repeat(2, 1fr); } .spt .prod-text { grid-template-columns: 1fr; } }
 
-/* ── 京都皇帝早生桐・環境への貢献の頁：章の目次 ── */
-.spt .chapters { padding: clamp(56px, 7vw, 110px) 0 clamp(72px, 9vw, 140px); background: var(--white); }
-.spt .ch-list { display: flex; flex-direction: column; gap: 14px; }
-.spt .ch { display: grid; grid-template-columns: 220px 1fr; gap: clamp(20px, 3vw, 44px); padding: 18px; border-radius: var(--r); background: var(--mist); transition: background-color .4s; }
-.spt .ch:hover { background: var(--haze); }
-.spt .ch .ph { aspect-ratio: 4 / 3; }
-.spt .ch .meta { display: flex; flex-direction: column; justify-content: center; padding: 6px 8px 6px 0; }
-.spt .ch .mono { color: var(--lilac-mid); }
-.spt .ch h3 { margin-top: 8px; }
-.spt .ch .subs { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
-.spt .ch .subs li { padding: 6px 12px; border-radius: 999px; background: var(--white); font-size: 13px; }
-.spt .ch .subs li .mono { margin-right: .5em; font-size: 10.5px; }
+/* ── 京都皇帝早生桐・環境への貢献：一つの頁で読み切る（2026-12-02 W6。前の「章の目次」は外した） ── */
+.spt .read { padding: clamp(64px, 8vw, 120px) 0; background: var(--white); }
+.spt .read.is-mist { background: var(--mist); }
+.spt .read > .wrap { display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.spt .read .side { position: sticky; top: calc(var(--head-h) + 28px); }
+.spt .read .num { display: block; font-family: var(--ff-mono); font-size: clamp(44px, 5.4vw, 84px); line-height: 1; color: var(--lilac); letter-spacing: -.03em; }
+.spt .read .side h2 { margin-top: 12px; }
+.spt .read .en-sub { display: block; margin-top: 6px; }
+.spt .read .side .ph { margin-top: clamp(22px, 3vw, 34px); aspect-ratio: 4 / 5; max-height: 62vh; }
+.spt .read .body { display: flex; flex-direction: column; gap: 14px; max-width: 42em; font-size: 16.5px; line-height: 2.05; color: #3e3540; }
+.spt .read .body h3 { margin-top: 26px; font-weight: 700; font-size: clamp(19px, 1.8vw, 23px); line-height: 1.5; color: var(--ink); }
+.spt .read .body h3:first-child { margin-top: 0; }
+.spt .read .r-note { padding: 12px 16px; border-radius: var(--r-sm); background: rgba(188, 172, 197, .16); font-size: 12.5px; line-height: 1.85; color: var(--lilac-mid); }
+.spt .read .r-table { margin: 4px 0; }
+.spt .read .r-table tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 16px; padding: 12px 18px; border-radius: var(--r-sm); }
+.spt .read .r-table tr:first-child { padding-bottom: 6px; font-family: var(--ff-mono); font-size: 11.5px; letter-spacing: .08em; color: var(--lilac-mid); }
+.spt .read .r-table tr:nth-child(even) { background: rgba(188, 172, 197, .14); }
+.spt .read .r-table tr.is-ours { background: var(--ink); color: var(--cream); }
+.spt .read .r-table tr:not(:first-child) th { font-weight: 700; color: var(--plum); }
+.spt .read .r-table tr.is-ours th { color: var(--lilac); }
+.spt .read .r-facts { display: flex; flex-direction: column; gap: 8px; }
+.spt .read .r-facts li { padding: 12px 18px; border-radius: var(--r-sm); background: rgba(188, 172, 197, .14); line-height: 1.85; }
+.spt .read .r-facts b { display: block; font-weight: 700; color: var(--plum); font-size: 14px; }
+.spt .read .r-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.spt .read .r-chips li { padding: 8px 16px; border-radius: 999px; background: var(--haze); font-size: 14px; line-height: 1.6; color: var(--ink); }
+.spt .read .r-figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.spt .read .r-fig { padding: 20px 20px 18px; border-radius: var(--r); background: var(--ink); color: var(--cream); }
+.spt .read .r-fig b { display: block; font-family: var(--ff-mono); font-weight: 400; font-size: clamp(30px, 3vw, 44px); line-height: 1.1; letter-spacing: -.02em; color: var(--white); white-space: nowrap; }
+.spt .read .r-fig b small { margin-left: .15em; font-size: .42em; letter-spacing: .02em; color: var(--lilac); }
+.spt .read .r-fig span { display: block; margin-top: 10px; font-size: 13px; line-height: 1.7; color: rgba(242, 240, 230, .8); }
+/* 頁の終わり：苗・山林・お問い合わせ（その頁から次にできること） */
+.spt .ask { padding: clamp(64px, 8vw, 110px) 0; background: radial-gradient(900px 480px at 100% 0%, rgba(188, 172, 197, .22), transparent 60%), var(--ink); color: var(--cream); }
+.spt .ask .wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) auto; gap: clamp(28px, 5vw, 80px); align-items: end; }
+.spt .ask .h-sec { margin-top: 16px; color: var(--white); }
+.spt .ask p:not(.tag) { margin-top: 18px; max-width: 36em; color: rgba(242, 240, 230, .82); }
+.spt .ask-btns { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
+.spt .ask-btns .btn { justify-content: space-between; }
 .spt .env-hero { position: relative; color: var(--white); background: var(--ink); overflow: hidden; }
 .spt .env-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .6; }
 .spt .env-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(40, 33, 41, .9), rgba(40, 33, 41, .25)); }
@@ -444,6 +469,7 @@ body.page-id-1674 .spt .wrap { width: var(--wrap) !important; margin-inline: aut
 .spt .env-hero .crumb { color: var(--lilac); }
 .spt .env-hero .h-display { margin-top: 18px; max-width: 12em; }
 .spt .env-hero .lead { color: rgba(255, 255, 255, .86); margin-top: 20px; max-width: 32em; }
+.spt .env-hero .kata-memo { background: rgba(188, 172, 197, .14); color: var(--lilac); }
 .spt .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: -60px; position: relative; z-index: 3; }
 .spt .three .card { padding: 26px; border-radius: var(--r); background: var(--white); box-shadow: 0 24px 50px -30px rgba(40, 33, 41, .45); }
 .spt .three .card .mono { color: var(--leaf); }
@@ -498,6 +524,10 @@ body.page-id-1674 .spt .wrap { width: var(--wrap) !important; margin-inline: aut
   .spt .foot-top { grid-template-columns: 1fr 1fr; }
   .spt .sec-head { grid-template-columns: 1fr; }
   .spt .company .ph { position: relative; top: 0; }
+  .spt .read > .wrap, .spt .ask .wrap { grid-template-columns: 1fr; }
+  .spt .read .side { position: static; }
+  .spt .read .side .ph { aspect-ratio: 16 / 10; max-height: none; }
+  .spt .read .body { max-width: none; }
   .spt .news-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
@@ -507,7 +537,9 @@ body.page-id-1674 .spt .wrap { width: var(--wrap) !important; margin-inline: aut
   .spt .brand .b-en { font-size: 12.5px; letter-spacing: .1em; }
   .spt .brand .b-ja { font-size: 9.5px; letter-spacing: .06em; }
   .spt .kata-bar { font-size: 11px; }
-  .spt .ch { grid-template-columns: 1fr; }
+  .spt .read .r-figs { grid-template-columns: 1fr; }
+  .spt .read .r-table tr { grid-template-columns: 1fr; gap: 2px; }
+  .spt .read .body { font-size: 15.5px; }
   .spt .news-cards { grid-template-columns: 1fr; }
   .spt .tb-label { display: none; }
   .spt .top-bar { font-size: 12px; }
